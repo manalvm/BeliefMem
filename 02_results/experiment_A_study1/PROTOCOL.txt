@@ -1,0 +1,12 @@
+C5-B1 PRE-REGISTERED VALIDATION (not test evidence): change-aware Bayesian IMAGINE with risk-aware selection.
+MODEL-BASED SELECTION (not learned memory management). Frozen DPT (stationary seed 0). C1-C5 results untouched.
+
+Fresh boards: val-select 900000+ (40 boards), val-gate 1000000+ (80 boards); settings S1, S1-NS, S1-REC,
+S1-NS-short, S1-REC-short; p in {0, 0.1, 0.2}; B in {8, 16}; |H| = 32.
+Phase 1 (val-select): all rule x k candidates -> tuned k per rule, default (best fixed) rule per B, and the selection
+hyper-parameters: point IMAGINE (delta), Bayesian mean (tau, delta), Bayesian LCB (tau, beta, delta).
+Phase 2 (val-gate, evaluated once): candidates = 4 rules at k = B and at their tuned k.
+Pre-registered criteria on val-gate (pooled over settings and B, board-bootstrap 95% CI):
+  R1 point IMAGINE - best fixed rule > 0 ; R2 Bayes-mean - point IMAGINE > 0 ; R3 LCB - Bayes-mean > 0 (beta* = 0 -> no)
+  GO: LCB - best fixed rule CI > 0 AND LCB - point IMAGINE >= 0 (point estimate).
+Usage: python scripts/c5_bayes_imagine.py --workers 4

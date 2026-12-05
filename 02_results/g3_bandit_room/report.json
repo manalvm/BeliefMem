@@ -1,0 +1,92 @@
+{
+ "mode": "full",
+ "cfg": {
+  "inst": 4000,
+  "seed": 7800000
+ },
+ "summary": {
+  "H32": {
+   "net_room_vs_point_pct": 7.9,
+   "ci95_pct": [
+    7.27,
+    8.56
+   ],
+   "net_room_vs_bayes16_pct": 5.2,
+   "regret_reduction_vs_point": 0.0487,
+   "regret_ci95": [
+    0.0459,
+    0.0514
+   ]
+  },
+  "H100": {
+   "net_room_vs_point_pct": 14.98,
+   "ci95_pct": [
+    14.21,
+    15.73
+   ],
+   "net_room_vs_bayes16_pct": 11.24,
+   "regret_reduction_vs_point": 0.0745,
+   "regret_ci95": [
+    0.0715,
+    0.0775
+   ]
+  },
+  "H500": {
+   "net_room_vs_point_pct": 21.95,
+   "ci95_pct": [
+    21.17,
+    22.72
+   ],
+   "net_room_vs_bayes16_pct": 18.92,
+   "regret_reduction_vs_point": 0.0859,
+   "regret_ci95": [
+    0.0828,
+    0.0885
+   ]
+  },
+  "decision_H32": "GREY",
+  "decision_H100": "GO",
+  "references_pct": {
+   "darkroom": {
+    "H32": 0.5,
+    "H100": 3.6
+   },
+   "metaothello": {
+    "H32": 0.0,
+    "H100": 0.0
+   }
+  }
+ },
+ "accuracy": [
+  {
+   "H": 32,
+   "point_ok": 39.2,
+   "mean_ok": 40.3,
+   "bayes8_ok": 41.9,
+   "bayes16_ok": 41.9,
+   "bayes32_ok": 41.9,
+   "ideal_ok": 47.1,
+   "oracle_ok": 50.0
+  },
+  {
+   "H": 100,
+   "point_ok": 40.5,
+   "mean_ok": 45.4,
+   "bayes8_ok": 43.1,
+   "bayes16_ok": 44.3,
+   "bayes32_ok": 45.6,
+   "ideal_ok": 55.5,
+   "oracle_ok": 58.5
+  },
+  {
+   "H": 500,
+   "point_ok": 42.4,
+   "mean_ok": 50.8,
+   "bayes8_ok": 43.9,
+   "bayes16_ok": 45.4,
+   "bayes32_ok": 47.6,
+   "ideal_ok": 64.4,
+   "oracle_ok": 68.6
+  }
+ ]
+}

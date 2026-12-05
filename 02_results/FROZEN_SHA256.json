@@ -1,0 +1,19 @@
+{
+ "checkpoints/c_belief_net_pure.pt": "07ec22a48822e73a7b935b205de96b31328d989ce9a3f204ab82ad3495487058",
+ "checkpoints/c_belief_net_residual_stage0.pt": "0d24cbe6b16f99ab3e7ba3cc0b79892febc2dd7c9d8dd15a265aeddbbe1540d4",
+ "PREREGISTRATION.md": "8e65e29bac06155b77bc43cbc88fe9bd3c195304d891297acb6cef24046400f1",
+ "C_TEACHER_TEST.md": "01a8bfb6ad9dfb6b19cb5bd7e836a410b9451b678c0612d16498d2c2b2e09061",
+ "C_BELIEF_STAGE0.md": "ca5e56b7d45ef48292237c500f663f965ff9c34742e9f1edbf959ba894b163b8",
+ "C_BELIEF_STAGE1.md": "580ca5390d6dbc2b3c5f9d679fc74b523ae5a972ecd7490dedeb0796fa3d5aa9",
+ "C_BELIEF_STAGE2.md": "427908100705e64c2e28b84178bc8a778408486c0177c799a584cb755257f392",
+ "C_DLMM_STAGE3.md": "4689dec8daf569fbdf164a83936a67a0a853f105b5cf4f3002238b6c374d163c",
+ "G1_GENERALIZATION.md": "ce72dfec1a033628c67bdfbc8a8dff8e77a908052db63fdb2feca3f17bd0814f",
+ "G_SLIPSHIFT.md": "896ceab8f75be57a4b1f6ac4373ddeaa111293e162920ae526c7f70de0e270b3",
+ "G2_SCALE.md": "d73bb67163078393d42413830425bd8ef68ce91189404808a1fd5b15c1a62c01",
+ "COST_STUDY.md": "44b4fc8ad74f079a3c2d279dc4c7bace753a260a43864f9d5ca0e2f582fe23fc",
+ "configs/pilot.yaml": "4e77f6da9e24a4aa6c4969ddc858ba2a5dfd2adf689e1e00eac7fafb27a2528d",
+ "configs/c5_confirm.yaml": "e613f5c5e018918dc9ce201c21a1972554ad60ae1e8dd3daf0bba84097b30d0e",
+ "reference/c_dlmm_stage3/models/transformer_tau1_r2_s0.pt": "7e226ec3b9c882d16bea6c9c7a31d7c28ad7dcc817724b619328ad3b026c8874",
+ "reference/c_dlmm_stage3/models/transformer_tau1_r2_s1.pt": "df06ae6fb32bc5a0745efa7b3d4cd3a9768e1361f14bda390d8fa7a91bd59803",
+ "reference/c_dlmm_stage3/models/transformer_tau1_r2_s2.pt": "320a4ab984c28ecfea499319ac9240dc7bb27976e983a1443970a99576b61393"
+}

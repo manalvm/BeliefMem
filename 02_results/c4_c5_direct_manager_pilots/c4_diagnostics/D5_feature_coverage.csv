@@ -1,0 +1,7 @@
+features,auc_in_greedy_oracle_set_B8
+C3 features,0.7569024034996819
+C3 + structure,0.7477093252277173
+structure only,0.7281147522999573
+jump_ev alone,0.6478774233727307
+U_n200 utility head,0.5258467775281809
+true Banzhaf u (K=64),0.6598670741977786

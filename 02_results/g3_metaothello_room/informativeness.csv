@@ -1,0 +1,4 @@
+rule,transitions,"consistent with own rule (sanity, must be 100%)",also consistent with nomidflip,also consistent with delflank,decisive (only own rule),also consistent with classic
+classic,5968,100.0,79.8,0.0,20.2,
+nomidflip,5975,100.0,,0.0,20.4,79.6
+delflank,6000,100.0,0.0,,100.0,0.0

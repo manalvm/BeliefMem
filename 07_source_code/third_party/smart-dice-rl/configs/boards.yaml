@@ -1,0 +1,42 @@
+# Board configurations. Board sizes and snake/ladder counts are fixed by the professor's
+# assignment (Section 6) and MUST NOT be changed: 30/3/3, 50/5/5, 100/8/8.
+
+generator:
+  generation_version: "1.0"
+  max_attempts: 1000          # bounded generate-and-validate; fails with a descriptive error
+  max_jump_retries: 200
+  # Board-SELECTION constraint (not a rule change): reject layouts whose reward-optimal policy
+  # (Value Iteration, gamma = alignment_gamma, professor's reward table) never reaches the goal,
+  # e.g. because a ladder->ladder->snake loop pays +19 per lap. Without this, 16% / 38% / 75%
+  # of random 30 / 50 / 100 boards are such "reward-goal misaligned" boards (measured on 300 seeds).
+  # See README "Assumptions" and the misalignment case study.
+  require_goal_aligned: true
+  alignment_gamma: 0.99
+
+# Static Board Mode: one fixed board per size (identical for every algorithm and seed).
+static_boards:
+  - {board_size: 30,  snakes: 3, ladders: 3, seed: 2026}
+  - {board_size: 50,  snakes: 5, ladders: 5, seed: 2026}
+  - {board_size: 100, snakes: 8, ladders: 8, seed: 2026}
+
+# Dynamic Board Mode (Challenge 3): layout family per size. Layout A uses the static board's
+# seed, so Layout A == the static board. Only positions change; N and counts never change.
+dynamic_layouts:
+  - {board_size: 30,  snakes: 3, ladders: 3, seeds: [2026, 3001, 3002]}
+  - {board_size: 50,  snakes: 5, ladders: 5, seeds: [2026, 5001, 5002]}
+  - {board_size: 100, snakes: 8, ladders: 8, seeds: [2026, 10001, 10002]}
+
+# Case study (Report Q7 / Challenge-6 flavour): a board deliberately generated WITHOUT the
+# alignment constraint, whose reward-optimal policy loops instead of reaching the goal.
+misaligned_case_study:
+  enabled: true
+  board_size: 30
+  snakes: 3
+  ladders: 3
+  seed: 5
+
+# Supplementary robustness study (NOT a generalisation test: a fresh agent is trained and
+# evaluated on each board). Same sizes/counts as the required configurations.
+robustness_boards:
+  enabled: true
+  board_seeds: [101, 102, 103, 104, 105, 106, 107, 108, 109, 110]

@@ -1,0 +1,17 @@
+group,B,method,J_mean,J_median,fail_rate,fallback_rate,n
+original,8,Bayes-mean IMAGINE,-6.696,-3.533,0.023,0.409,900
+original,8,best candidate (privileged),-4.55,-3.1,0.01,,900
+original,8,best fixed rule,-7.249,-3.266,0.03,,900
+original,8,point IMAGINE,-6.84,-3.266,0.026,0.988,900
+original,16,Bayes-mean IMAGINE,-6.239,-3.32,0.021,0.334,900
+original,16,best candidate (privileged),-3.958,-3.0,0.007,,900
+original,16,best fixed rule,-7.249,-3.266,0.03,,900
+original,16,point IMAGINE,-6.873,-3.266,0.026,0.988,900
+short,8,Bayes-mean IMAGINE,-10.636,-4.0,0.053,0.407,600
+short,8,best candidate (privileged),-5.746,-3.213,0.018,,600
+short,8,best fixed rule,-11.134,-4.0,0.057,,600
+short,8,point IMAGINE,-10.637,-4.0,0.052,0.988,600
+short,16,Bayes-mean IMAGINE,-11.627,-4.0,0.062,0.305,600
+short,16,best candidate (privileged),-7.092,-3.251,0.03,,600
+short,16,best fixed rule,-11.134,-4.0,0.057,,600
+short,16,point IMAGINE,-10.827,-4.0,0.053,0.988,600

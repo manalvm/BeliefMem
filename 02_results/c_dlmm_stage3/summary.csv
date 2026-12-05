@@ -1,0 +1,22 @@
+dpt_seed,method,J_mean,J_median,fail_rate,size
+0,Bayesian IMAGINE,-8.928,-4.0,0.037,9.984
+0,T-L-fact-lite,-6.898,-3.975,0.022,4.732
+0,best fixed rule,-9.683,-3.97,0.045,8.0
+0,point IMAGINE,-9.673,-3.955,0.045,8.049
+0,privileged greedy oracle,-3.327,-3.0,0.003,3.145
+0,student DLMM,-8.074,-4.0,0.03,4.938
+0,teacher T-L-fact,-5.768,-3.549,0.014,5.522
+1,Bayesian IMAGINE,-8.523,-4.0,0.034,9.954
+1,T-L-fact-lite,-7.279,-3.995,0.026,4.397
+1,best fixed rule,-9.667,-3.934,0.043,8.0
+1,point IMAGINE,-9.488,-3.894,0.042,8.077
+1,privileged greedy oracle,-3.245,-3.0,0.002,2.922
+1,student DLMM,-8.26,-4.0,0.031,4.911
+1,teacher T-L-fact,-6.059,-3.808,0.018,5.027
+2,Bayesian IMAGINE,-8.446,-4.0,0.032,10.016
+2,T-L-fact-lite,-6.95,-3.606,0.022,4.792
+2,best fixed rule,-9.262,-3.907,0.039,8.0
+2,point IMAGINE,-9.044,-3.861,0.038,8.078
+2,privileged greedy oracle,-3.45,-3.0,0.004,3.179
+2,student DLMM,-7.952,-4.0,0.029,4.928
+2,teacher T-L-fact,-6.326,-3.583,0.019,5.533

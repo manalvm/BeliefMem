@@ -1,0 +1,17 @@
+{
+  "eps": 0.05,
+  "best_comparator": "C3_marginal_head",
+  "diff_decisive": 0.09641354016354016,
+  "ci": [
+    0.019118716931216934,
+    0.1739656986531986
+  ],
+  "per_seed_decision_head_decisive": {
+    "0": 0.49532828282828284,
+    "1": 0.4846410533910534,
+    "2": 0.4939303751803752
+  },
+  "share_decisive_states": 0.1175,
+  "share_states_stop_near_optimal": 0.9025,
+  "PASS": false
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boardmem"
+version = "0.1.0"
+description = "BoardMem: oracle-grounded, validity-aware memory retention for frozen in-context RL agents"
+requires-python = ">=3.11"
+dependencies = ["smart-dice-rl==1.0.0", "numpy>=1.26", "pandas>=2.1", "scipy>=1.11", "matplotlib>=3.8", "PyYAML>=6.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["ignore:.*deprecated - use.*:DeprecationWarning:matplotlib.*"]

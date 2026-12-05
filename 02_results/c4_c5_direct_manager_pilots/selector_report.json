@@ -1,0 +1,91 @@
+{
+  "label": "EXPLORATORY - set selector; C3 training boards only (0-199 train, 200-299 tune, 300-399 eval)",
+  "default_rule": {
+    "8": "jump_priority_k6",
+    "16": "dedup_latest_k12"
+  },
+  "thresholds_tuned": {
+    "imagine": 0.05,
+    "select": 0.5
+  },
+  "selector_weights": {
+    "imag_J_slip": 0.5920000076293945,
+    "imag_success_slip": -0.07000000029802322,
+    "imag_J_det": -0.007000000216066837,
+    "imag_reach_det": -0.19300000369548798,
+    "disagree_full": -0.43799999356269836,
+    "size": -0.09399999678134918,
+    "n_jump": -0.17100000381469727,
+    "n_contradicted": -0.4359999895095825,
+    "recency": -0.06800000369548798,
+    "B16": 0.0,
+    "rule_fifo": 0.29499998688697815,
+    "rule_dedup_latest": 0.09099999815225601,
+    "rule_jump_priority": 0.25099998712539673,
+    "rule_removal_effect": 0.18000000715255737
+  },
+  "chosen_counts_SELECT": {
+    "jump_priority_k6": 98,
+    "dedup_latest_k12": 98,
+    "fifo_k8|dedup_latest_k8": 3,
+    "removal_effect_k7": 1
+  },
+  "contrasts_pooled_B8_B16": {
+    "SELECT (learned, fallback) - best fixed rule (default)": {
+      "dJ": 0.624,
+      "ci": [
+        -0.0,
+        1.516
+      ]
+    },
+    "IMAGINE (no learning, fallback) - best fixed rule (default)": {
+      "dJ": 0.885,
+      "ci": [
+        0.257,
+        1.806
+      ]
+    },
+    "SELECT (learned, fallback) - IMAGINE (no learning, fallback)": {
+      "dJ": -0.261,
+      "ci": [
+        -0.411,
+        -0.129
+      ]
+    },
+    "SELECT (learned, fallback) - jump_priority (B)": {
+      "dJ": 0.954,
+      "ci": [
+        -1.012,
+        3.082
+      ]
+    },
+    "SELECT (learned, fallback) - C3 head (fill B)": {
+      "dJ": 3.923,
+      "ci": [
+        0.154,
+        8.237
+      ]
+    },
+    "SELECT (no fallback) - best fixed rule (default)": {
+      "dJ": -0.105,
+      "ci": [
+        -2.556,
+        2.182
+      ]
+    },
+    "IMAGINE (no fallback) - best fixed rule (default)": {
+      "dJ": 0.473,
+      "ci": [
+        -1.657,
+        2.485
+      ]
+    },
+    "SELECT (learned, fallback) - DAgger round 1, STOP (seed avg)": {
+      "dJ": 1.9,
+      "ci": [
+        0.149,
+        4.407
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+dpt_seed,group,B,method,J_mean,J_median,fail_rate,fallback_rate,n
+0,original,8,Bayesian IMAGINE,-6.8325,-3.817,0.0236,0.3792,10800
+0,original,8,EXPL Bayesian tau=inf,-6.684,-3.3224,0.0236,0.533,10800
+0,original,8,EXPL Bayesian true slip (privileged),-6.8416,-3.8343,0.0234,0.3825,10800
+0,original,8,EXPL point IMAGINE no fallback,-6.9001,-3.2663,0.0255,0.6569,10800
+0,original,8,best fixed rule,-7.3927,-3.2751,0.029,1.0,10800
+0,original,8,point IMAGINE,-7.128,-3.271,0.027,0.9863,10800
+0,original,8,privileged best candidate,-4.4564,-3.0,0.0095,0.3959,10800
+0,original,16,Bayesian IMAGINE,-6.5099,-3.4122,0.0219,0.301,10800
+0,original,16,EXPL Bayesian tau=inf,-6.4098,-3.2559,0.0222,0.3841,10800
+0,original,16,EXPL Bayesian true slip (privileged),-6.3931,-3.3919,0.0207,0.3033,10800
+0,original,16,EXPL point IMAGINE no fallback,-6.8341,-3.2506,0.025,0.5157,10800
+0,original,16,best fixed rule,-7.3927,-3.2751,0.029,1.0,10800
+0,original,16,point IMAGINE,-7.0914,-3.2684,0.0268,0.9844,10800
+0,original,16,privileged best candidate,-4.0392,-3.0,0.0074,0.2023,10800
+0,short,8,Bayesian IMAGINE,-10.6781,-4.0,0.0503,0.3799,7200
+0,short,8,EXPL Bayesian tau=inf,-10.8427,-4.0,0.0518,0.5112,7200
+0,short,8,EXPL Bayesian true slip (privileged),-10.799,-4.0,0.0517,0.3843,7200
+0,short,8,EXPL point IMAGINE no fallback,-11.2733,-4.0,0.0549,0.6371,7200
+0,short,8,best fixed rule,-11.462,-4.0,0.0565,1.0,7200
+0,short,8,point IMAGINE,-11.2797,-4.0,0.0549,0.9836,7200
+0,short,8,privileged best candidate,-6.0997,-3.3064,0.0192,0.2986,7200
+0,short,16,Bayesian IMAGINE,-10.9846,-4.0,0.0528,0.2856,7200
+0,short,16,EXPL Bayesian tau=inf,-11.2442,-4.0,0.055,0.3497,7200
+0,short,16,EXPL Bayesian true slip (privileged),-10.9545,-4.0,0.0522,0.2893,7200
+0,short,16,EXPL point IMAGINE no fallback,-11.5439,-4.0,0.0571,0.5,7200
+0,short,16,best fixed rule,-11.462,-4.0,0.0565,1.0,7200
+0,short,16,point IMAGINE,-11.2364,-4.0,0.0546,0.9833,7200
+0,short,16,privileged best candidate,-6.2389,-3.2602,0.0211,0.2074,7200
+1,original,8,Bayesian IMAGINE,-6.8345,-3.8663,0.0233,0.3789,10800
+1,original,8,EXPL Bayesian tau=inf,-6.7409,-3.3345,0.0244,0.5386,10800
+1,original,8,EXPL Bayesian true slip (privileged),-6.8604,-3.8765,0.0236,0.3806,10800
+1,original,8,EXPL point IMAGINE no fallback,-7.0306,-3.2626,0.0269,0.6701,10800
+1,original,8,best fixed rule,-7.5174,-3.2639,0.0306,1.0,10800
+1,original,8,point IMAGINE,-7.2346,-3.2618,0.0286,0.9869,10800
+1,original,8,privileged best candidate,-4.4317,-3.0,0.0093,0.4039,10800
+1,original,16,Bayesian IMAGINE,-6.3485,-3.4312,0.0205,0.3012,10800
+1,original,16,EXPL Bayesian tau=inf,-6.291,-3.2584,0.0214,0.3875,10800
+1,original,16,EXPL Bayesian true slip (privileged),-6.3124,-3.4143,0.0202,0.3044,10800
+1,original,16,EXPL point IMAGINE no fallback,-6.872,-3.2502,0.0253,0.5202,10800
+1,original,16,best fixed rule,-7.5174,-3.2639,0.0306,1.0,10800
+1,original,16,point IMAGINE,-7.2573,-3.2605,0.0288,0.9856,10800
+1,original,16,privileged best candidate,-4.0306,-3.0,0.0069,0.2095,10800
+1,short,8,Bayesian IMAGINE,-10.6046,-4.0,0.05,0.3812,7200
+1,short,8,EXPL Bayesian tau=inf,-11.024,-4.0,0.0536,0.5229,7200
+1,short,8,EXPL Bayesian true slip (privileged),-10.7426,-4.0,0.0506,0.3894,7200
+1,short,8,EXPL point IMAGINE no fallback,-11.3353,-4.0,0.0562,0.6508,7200
+1,short,8,best fixed rule,-11.6268,-4.0,0.0588,1.0,7200
+1,short,8,point IMAGINE,-11.4629,-4.0,0.0572,0.9836,7200
+1,short,8,privileged best candidate,-6.2199,-3.3238,0.0204,0.3015,7200
+1,short,16,Bayesian IMAGINE,-10.9194,-4.0,0.0515,0.2836,7200
+1,short,16,EXPL Bayesian tau=inf,-11.0643,-4.0,0.0542,0.3615,7200
+1,short,16,EXPL Bayesian true slip (privileged),-10.967,-4.0,0.0521,0.2921,7200
+1,short,16,EXPL point IMAGINE no fallback,-11.6711,-4.0,0.0589,0.5185,7200
+1,short,16,best fixed rule,-11.6268,-4.0,0.0588,1.0,7200
+1,short,16,point IMAGINE,-11.5084,-4.0,0.0578,0.9831,7200
+1,short,16,privileged best candidate,-6.4354,-3.2881,0.0224,0.2224,7200
+2,original,8,Bayesian IMAGINE,-6.6284,-3.9053,0.0215,0.3718,10800
+2,original,8,EXPL Bayesian tau=inf,-6.5096,-3.3314,0.022,0.5265,10800
+2,original,8,EXPL Bayesian true slip (privileged),-6.6636,-3.8104,0.0219,0.3794,10800
+2,original,8,EXPL point IMAGINE no fallback,-6.9411,-3.2684,0.0258,0.6547,10800
+2,original,8,best fixed rule,-7.3094,-3.2884,0.0282,1.0,10800
+2,original,8,point IMAGINE,-6.9512,-3.2771,0.0255,0.9868,10800
+2,original,8,privileged best candidate,-4.3064,-3.0,0.0084,0.3969,10800
+2,original,16,Bayesian IMAGINE,-6.1408,-3.3977,0.0188,0.2908,10800
+2,original,16,EXPL Bayesian tau=inf,-6.1173,-3.2578,0.0195,0.3718,10800
+2,original,16,EXPL Bayesian true slip (privileged),-6.2214,-3.413,0.0194,0.2956,10800
+2,original,16,EXPL point IMAGINE no fallback,-6.831,-3.2505,0.025,0.5023,10800
+2,original,16,best fixed rule,-7.3094,-3.2884,0.0282,1.0,10800
+2,original,16,point IMAGINE,-6.9436,-3.2748,0.0255,0.9856,10800
+2,original,16,privileged best candidate,-3.9309,-3.0,0.0065,0.1969,10800
+2,short,8,Bayesian IMAGINE,-10.3451,-4.0,0.0469,0.384,7200
+2,short,8,EXPL Bayesian tau=inf,-10.7351,-4.0,0.0497,0.5251,7200
+2,short,8,EXPL Bayesian true slip (privileged),-10.3737,-4.0,0.0469,0.3903,7200
+2,short,8,EXPL point IMAGINE no fallback,-11.1425,-4.0,0.0533,0.6283,7200
+2,short,8,best fixed rule,-11.2851,-4.0,0.0539,1.0,7200
+2,short,8,point IMAGINE,-11.0831,-4.0,0.0522,0.9838,7200
+2,short,8,privileged best candidate,-5.9922,-3.3136,0.0183,0.2899,7200
+2,short,16,Bayesian IMAGINE,-10.8742,-4.0,0.0517,0.2856,7200
+2,short,16,EXPL Bayesian tau=inf,-11.0656,-4.0,0.0529,0.3694,7200
+2,short,16,EXPL Bayesian true slip (privileged),-10.8986,-4.0,0.0519,0.3007,7200
+2,short,16,EXPL point IMAGINE no fallback,-11.5968,-4.0,0.0572,0.4862,7200
+2,short,16,best fixed rule,-11.2851,-4.0,0.0539,1.0,7200
+2,short,16,point IMAGINE,-11.0985,-4.0,0.0524,0.9833,7200
+2,short,16,privileged best candidate,-6.2718,-3.262,0.0214,0.2106,7200

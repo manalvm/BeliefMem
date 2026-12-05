@@ -1,0 +1,41 @@
+# Experiment A — C5-B1 confirmatory study 2. FROZEN. See PREREGISTRATION.md (hash verified by the notebook).
+preregistration: PREREGISTRATION.md
+preregistration_sha256: 8e65e29bac06155b77bc43cbc88fe9bd3c195304d891297acb6cef24046400f1
+frozen_tuning: frozen/tuning_val_select.json
+frozen_tuning_sha256: 3251929482b31ae5d462376d44be14177bc8cab570a4afb6979f7012fdf61fdc
+study1_board_diffs: frozen/study1_test_board_diffs.csv
+study1_board_diffs_sha256: 9f6816be3ebbc7c3f25800930b847d6ae3f32a49b06991cda9a2deea8db5a353
+checkpoints:
+  0: checkpoints/dpt_stationary_N30_seed0.pt
+  1: checkpoints/dpt_stationary_N30_seed1.pt
+  2: checkpoints/dpt_stationary_N30_seed2.pt
+dpt_seeds_full: [0, 1, 2]        # seed 0 = primary (run first)
+dpt_seeds_quick: [0]
+study_seed_offset: 2000000       # boards 2000000..2001199 (layouts +50000)
+n_boards_full: 1200
+quick_seed_offset: 2900000       # pipeline check only, never analysed as results
+n_boards_quick: 2
+slip_p: [0.0, 0.1, 0.2]
+n_posterior_samples: 32
+sesoi: 0.3
+used_seed_ranges:                # every board-seed range used before (incl. +50000 layout seeds)
+  - [100000, 103999]             # DPT pretraining
+  - [150000, 153999]
+  - [200000, 200049]             # C1 / C3 validation
+  - [250000, 250049]
+  - [300000, 300099]             # C1 / C3 test
+  - [350000, 350099]
+  - [400000, 400399]             # C3 / C4 training
+  - [450000, 450399]
+  - [600000, 600049]             # C4 validation
+  - [650000, 650049]
+  - [700000, 700099]             # C4 test (reserved, never evaluated)
+  - [750000, 750099]
+  - [800000, 800399]             # C4 short training
+  - [850000, 850399]
+  - [900000, 900039]             # B1 validation-select
+  - [950000, 950039]
+  - [1000000, 1000079]           # B1 validation-gate
+  - [1050000, 1050079]
+  - [1100000, 1100099]           # B1 final test (Study 1)
+  - [1150000, 1150099]

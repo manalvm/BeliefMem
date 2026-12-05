@@ -1,0 +1,43 @@
+# C4 (EXPLORATORY): structure-aware memory selection on the FROZEN DPT (no retraining). See src/boardmem/c4.py.
+full:
+  n: 30
+  H: 32
+  budgets: [8, 16]
+  settings: [S1, S1-NS, S1-REC, S1-NS-short, S1-REC-short]   # *-short: current regime = last 4 of 32 memories
+  slip_p: [0.0, 0.1, 0.2]
+  n_train_orig: 400          # = C3 training boards (labels importable and checked)
+  n_train_short: 400
+  pilot_val_boards: 20       # x 15 combos; the gate uses ONLY these validation boards
+  n_val_boards: 50
+  n_test_boards: 100
+  banzhaf_samples: 16
+  greedy_steps: 16
+  beam_width: 4
+  random_samples: 64
+  manager_seeds: [0, 1, 2]
+  manager_steps: 3000
+  lambda_v: 1.0              # fixed to the C3 validation-tuned value
+  tune_mu: [0.3, 1.0, 3.0]   # diversity weight of S-div, tuned on pilot validation boards
+  gate_min_dkappa: 0.10      # pre-stated: best C4 method vs retrained U on validation
+  backbone: checkpoints/dpt_stationary_N30_seed0.pt
+quick:
+  n: 30
+  H: 32
+  budgets: [8]
+  settings: [S1-NS, S1-NS-short]
+  slip_p: [0.0, 0.2]
+  n_train_orig: 6
+  n_train_short: 6
+  pilot_val_boards: 2
+  n_val_boards: 3
+  n_test_boards: 2
+  banzhaf_samples: 2
+  greedy_steps: 4
+  beam_width: 2
+  random_samples: 4
+  manager_seeds: [0]
+  manager_steps: 40
+  lambda_v: 1.0
+  tune_mu: [1.0]
+  gate_min_dkappa: 0.10
+  backbone: checkpoints/dpt_stationary_N30_seed0.pt

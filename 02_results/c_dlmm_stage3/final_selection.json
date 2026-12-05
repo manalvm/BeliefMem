@@ -1,0 +1,34 @@
+{
+ "config": "transformer_tau1",
+ "cfg": {
+  "name": "transformer_tau1",
+  "encoder": "transformer",
+  "tau": 1.0
+ },
+ "rounds": 2,
+ "mode": "stop",
+ "kappa": 20.0,
+ "model_paths": [
+  "/kaggle/working/boardmem/results/c_dlmm_stage3/models/transformer_tau1_r2_s0.pt",
+  "/kaggle/working/boardmem/results/c_dlmm_stage3/models/transformer_tau1_r2_s1.pt",
+  "/kaggle/working/boardmem/results/c_dlmm_stage3/models/transformer_tau1_r2_s2.pt"
+ ],
+ "model_sha256": [
+  "7e226ec3b9c882d16bea6c9c7a31d7c28ad7dcc817724b619328ad3b026c8874",
+  "df06ae6fb32bc5a0745efa7b3d4cd3a9768e1361f14bda390d8fa7a91bd59803",
+  "320a4ab984c28ecfea499319ac9240dc7bb27976e983a1443970a99576b61393"
+ ],
+ "val": {
+  "student": -6.865156599734417,
+  "teacher": -5.794543575440506,
+  "point": -8.134667009462873,
+  "student_minus_point": 1.269510409728458,
+  "retained_gain": 0.5424971996226432,
+  "rounds_J": {
+   "0": -7.108808110844946,
+   "1": -7.542595635477013,
+   "2": -6.865156599734417
+  }
+ },
+ "GATE_PASSED": true
+}

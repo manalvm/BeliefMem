@@ -1,0 +1,9 @@
+method,fail,n,recon_err_point,recon_err_bayes_tau_star,imag_minus_true,short_share,p_zero_share
+Bayes-LCB IMAGINE,False,2360,2.948,2.997,-1.61,0.395,0.323
+Bayes-LCB IMAGINE,True,40,4.4,4.625,111.596,0.675,0.95
+Bayes-mean IMAGINE,False,2360,2.948,2.997,-1.61,0.395,0.323
+Bayes-mean IMAGINE,True,40,4.4,4.625,111.596,0.675,0.95
+best fixed rule,False,2332,2.943,2.992,,0.395,0.319
+best fixed rule,True,68,3.971,4.118,,0.588,0.824
+point IMAGINE,False,2340,2.944,2.995,1.322,0.394,0.321
+point IMAGINE,True,60,4.1,4.167,110.529,0.633,0.8

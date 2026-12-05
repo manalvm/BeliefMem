@@ -1,0 +1,59 @@
+# Experiment definitions. Static and dynamic results are written to separate directories and
+# are never mixed.
+
+seeds: [0, 1, 2, 3, 4]          # independent runs per (board, algorithm, condition)
+workers: 4                      # parallel processes
+
+rules:                          # provisional conventions (professor left these open)
+  overshoot_rule: stay          # stay on the square, reward -10, counts as one step
+  chain_jumps: false            # at most one snake/ladder jump per action
+  max_steps: null               # null -> max_steps_factor * N
+  max_steps_factor: 4
+
+rewards:                        # professor's initial reward table (one event reward per action)
+  goal: 100.0
+  ladder: 20.0
+  snake: -20.0
+  normal: -1.0
+  overshoot: -10.0
+
+evaluation:
+  n_eval_episodes: 10           # greedy (epsilon = 0), no Q updates; deterministic up to tie-breaking
+  n_random_baseline_episodes: 1000
+  convergence:
+    consecutive: 5              # K consecutive evaluation checkpoints
+    reward_tolerance: 0.05      # within 5% of the Value-Iteration reference reward
+  recovery:
+    consecutive: 3
+    reward_tolerance: 0.05
+
+logging:
+  log_transitions: true         # every training transition -> transitions.csv.gz
+
+static:
+  episodes: {30: 3000, 50: 5000, 100: 10000}
+  eval_interval: {30: 5, 50: 5, 100: 5}     # dense: convergence episode resolution = 5
+
+dynamic:
+  # Episode-boundary schedule: Layout A for E episodes, then B for E, then C for E.
+  segment_episodes: {30: 1500, 50: 2500, 100: 5000}
+  eval_interval: {30: 5, 50: 5, 100: 5}     # recovery-time resolution = 5 episodes
+  conditions: [continual, reset_on_change, fixed_policy]
+  # OPTIONAL additional test: layout changes at fixed global step indices within one continuous
+  # lifetime. Disabled by default; never required for the core deliverables.
+  step_boundary_test:
+    enabled: false
+    board_size: 30
+    total_episodes: 4500
+    change_steps: [15000, 30000]   # global action indices at which Layout B, then C, take effect
+    eval_interval: 10
+
+case_study:
+  algorithms: [q_learning, sarsa]
+  episodes: 3000
+  eval_interval: 25
+
+robustness:
+  seeds: [0, 1, 2]
+  eval_interval: 5
+  log_transitions: false

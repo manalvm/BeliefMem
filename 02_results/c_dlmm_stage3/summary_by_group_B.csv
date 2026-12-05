@@ -1,0 +1,85 @@
+dpt_seed,group,B,method,J_mean,J_median,fail_rate,size
+0,original,8,Bayesian IMAGINE,-7.343,-4.0,0.027,8.0
+0,original,8,T-L-fact-lite,-5.039,-3.475,0.009,3.566
+0,original,8,best fixed rule,-7.532,-3.422,0.029,8.0
+0,original,8,point IMAGINE,-7.405,-3.417,0.028,8.0
+0,original,8,privileged greedy oracle,-3.075,-3.0,0.001,2.601
+0,original,8,student DLMM,-7.183,-4.0,0.026,3.318
+0,original,8,teacher T-L-fact,-5.237,-3.379,0.011,4.337
+0,original,16,Bayesian IMAGINE,-7.0,-3.896,0.024,12.04
+0,original,16,T-L-fact-lite,-5.308,-3.431,0.011,5.702
+0,original,16,best fixed rule,-7.532,-3.422,0.029,8.0
+0,original,16,point IMAGINE,-7.394,-3.413,0.028,8.096
+0,original,16,privileged greedy oracle,-3.024,-2.803,0.001,3.776
+0,original,16,student DLMM,-7.166,-4.0,0.026,5.593
+0,original,16,teacher T-L-fact,-5.218,-3.369,0.011,6.494
+0,short,8,Bayesian IMAGINE,-12.087,-4.037,0.058,8.0
+0,short,8,T-L-fact-lite,-9.489,-4.0,0.04,3.882
+0,short,8,best fixed rule,-12.909,-4.038,0.068,8.0
+0,short,8,point IMAGINE,-13.065,-4.031,0.07,8.0
+0,short,8,privileged greedy oracle,-3.864,-3.0,0.007,2.518
+0,short,8,student DLMM,-9.2,-4.011,0.035,4.057
+0,short,8,teacher T-L-fact,-6.658,-4.0,0.02,4.502
+0,short,16,Bayesian IMAGINE,-11.037,-4.044,0.05,11.86
+0,short,16,T-L-fact-lite,-9.48,-4.0,0.04,5.875
+0,short,16,best fixed rule,-12.909,-4.038,0.068,8.0
+0,short,16,point IMAGINE,-13.103,-4.044,0.07,8.1
+0,short,16,privileged greedy oracle,-3.623,-3.0,0.005,3.64
+0,short,16,student DLMM,-9.645,-4.067,0.038,7.265
+0,short,16,teacher T-L-fact,-6.501,-4.0,0.018,6.863
+1,original,8,Bayesian IMAGINE,-7.018,-4.0,0.022,8.0
+1,original,8,T-L-fact-lite,-5.899,-3.448,0.017,3.5
+1,original,8,best fixed rule,-8.21,-3.422,0.032,8.0
+1,original,8,point IMAGINE,-8.013,-3.394,0.031,8.0
+1,original,8,privileged greedy oracle,-3.147,-3.0,0.001,2.512
+1,original,8,student DLMM,-7.447,-4.0,0.026,3.318
+1,original,8,teacher T-L-fact,-5.038,-3.434,0.011,4.137
+1,original,16,Bayesian IMAGINE,-6.848,-3.767,0.021,11.858
+1,original,16,T-L-fact-lite,-5.786,-3.412,0.016,5.131
+1,original,16,best fixed rule,-8.21,-3.422,0.032,8.0
+1,original,16,point IMAGINE,-7.998,-3.379,0.031,8.156
+1,original,16,privileged greedy oracle,-3.101,-3.0,0.001,3.367
+1,original,16,student DLMM,-7.5,-4.0,0.027,5.584
+1,original,16,teacher T-L-fact,-4.672,-3.416,0.008,5.891
+1,short,8,Bayesian IMAGINE,-10.683,-4.01,0.05,8.0
+1,short,8,T-L-fact-lite,-9.463,-4.0,0.04,3.675
+1,short,8,best fixed rule,-11.851,-4.0,0.06,8.0
+1,short,8,point IMAGINE,-11.861,-4.0,0.06,8.0
+1,short,8,privileged greedy oracle,-3.438,-3.0,0.003,2.448
+1,short,8,student DLMM,-9.129,-4.076,0.035,4.018
+1,short,8,teacher T-L-fact,-7.827,-4.0,0.03,4.062
+1,short,16,Bayesian IMAGINE,-11.133,-4.113,0.053,11.983
+1,short,16,T-L-fact-lite,-9.408,-4.0,0.04,5.363
+1,short,16,best fixed rule,-11.851,-4.0,0.06,8.0
+1,short,16,point IMAGINE,-11.561,-4.0,0.058,8.153
+1,short,16,privileged greedy oracle,-3.415,-3.0,0.003,3.343
+1,short,16,student DLMM,-9.748,-4.062,0.042,7.182
+1,short,16,teacher T-L-fact,-7.901,-4.0,0.032,6.03
+2,original,8,Bayesian IMAGINE,-7.727,-4.0,0.029,8.0
+2,original,8,T-L-fact-lite,-5.399,-3.375,0.011,3.592
+2,original,8,best fixed rule,-8.264,-3.42,0.032,8.0
+2,original,8,point IMAGINE,-8.105,-3.415,0.032,8.0
+2,original,8,privileged greedy oracle,-3.353,-2.806,0.003,2.629
+2,original,8,student DLMM,-6.99,-4.0,0.023,3.336
+2,original,8,teacher T-L-fact,-5.523,-3.407,0.014,4.389
+2,original,16,Bayesian IMAGINE,-7.745,-3.953,0.029,12.171
+2,original,16,T-L-fact-lite,-5.268,-3.354,0.01,5.794
+2,original,16,best fixed rule,-8.264,-3.42,0.032,8.0
+2,original,16,point IMAGINE,-7.984,-3.407,0.031,8.147
+2,original,16,privileged greedy oracle,-3.304,-2.727,0.003,3.887
+2,original,16,student DLMM,-7.641,-4.0,0.029,5.629
+2,original,16,teacher T-L-fact,-5.494,-3.349,0.014,6.587
+2,short,8,Bayesian IMAGINE,-9.231,-4.0,0.033,8.0
+2,short,8,T-L-fact-lite,-9.374,-4.0,0.038,3.78
+2,short,8,best fixed rule,-10.76,-4.0,0.05,8.0
+2,short,8,point IMAGINE,-10.528,-4.0,0.048,8.0
+2,short,8,privileged greedy oracle,-3.659,-3.0,0.005,2.46
+2,short,8,student DLMM,-8.888,-4.064,0.033,4.017
+2,short,8,teacher T-L-fact,-7.664,-4.0,0.027,4.488
+2,short,16,Bayesian IMAGINE,-9.789,-4.054,0.04,11.823
+2,short,16,T-L-fact-lite,-9.376,-4.0,0.038,6.098
+2,short,16,best fixed rule,-10.76,-4.0,0.05,8.0
+2,short,16,point IMAGINE,-10.56,-4.0,0.048,8.17
+2,short,16,privileged greedy oracle,-3.606,-3.0,0.005,3.66
+2,short,16,student DLMM,-8.928,-4.065,0.033,7.177
+2,short,16,teacher T-L-fact,-7.439,-4.0,0.025,6.713

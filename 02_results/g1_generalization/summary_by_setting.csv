@@ -1,0 +1,97 @@
+setting,label,J_mean,J_median,fail_rate,size
+G-ABC,DPT | Bayesian IMAGINE,-10.343,-4.0,0.047,10.243
+G-ABC,DPT | T-L-fact-lite,-10.066,-4.098,0.042,5.213
+G-ABC,DPT | best fixed rule,-13.075,-4.018,0.063,8.0
+G-ABC,"DPT | full history (32, over budget; reference)",-15.193,-4.151,0.087,32.0
+G-ABC,DPT | point IMAGINE,-12.437,-4.013,0.06,8.063
+G-ABC,DPT | student DLMM,-10.803,-4.099,0.053,4.79
+G-ABC,DPT | teacher T-L-fact,-9.19,-4.0,0.04,6.002
+G-ABC,DPT-NS | Bayesian IMAGINE,-8.992,-4.0,0.035,10.007
+G-ABC,DPT-NS | best fixed rule,-10.69,-4.0,0.047,8.0
+G-ABC,"DPT-NS | full history (32, over budget; reference)",-10.324,-4.0,0.043,32.0
+G-ABC,DPT-NS | point IMAGINE,-10.043,-4.0,0.043,8.07
+G-ABC,DPT-NS | teacher T-L-fact,-10.741,-4.036,0.05,5.245
+G-LOCAL,DPT | Bayesian IMAGINE,-6.225,-3.452,0.02,9.78
+G-LOCAL,DPT | T-L-fact-lite,-6.378,-3.287,0.022,4.97
+G-LOCAL,DPT | best fixed rule,-5.702,-3.0,0.017,8.0
+G-LOCAL,"DPT | full history (32, over budget; reference)",-4.894,-3.0,0.01,32.0
+G-LOCAL,DPT | point IMAGINE,-5.684,-3.0,0.017,8.013
+G-LOCAL,DPT | student DLMM,-7.934,-4.0,0.032,6.097
+G-LOCAL,DPT | teacher T-L-fact,-5.156,-3.268,0.01,5.532
+G-LOCAL,DPT-NS | Bayesian IMAGINE,-5.848,-3.369,0.017,9.827
+G-LOCAL,DPT-NS | best fixed rule,-5.718,-3.0,0.017,8.0
+G-LOCAL,"DPT-NS | full history (32, over budget; reference)",-5.497,-3.0,0.013,32.0
+G-LOCAL,DPT-NS | point IMAGINE,-5.663,-3.0,0.017,8.057
+G-LOCAL,DPT-NS | teacher T-L-fact,-4.143,-3.258,0.003,4.863
+G-RANDTIME,DPT | Bayesian IMAGINE,-8.074,-4.0,0.033,10.023
+G-RANDTIME,DPT | T-L-fact-lite,-6.746,-3.426,0.025,4.717
+G-RANDTIME,DPT | best fixed rule,-9.272,-3.69,0.04,8.0
+G-RANDTIME,"DPT | full history (32, over budget; reference)",-9.674,-3.606,0.043,32.0
+G-RANDTIME,DPT | point IMAGINE,-9.116,-3.678,0.04,8.083
+G-RANDTIME,DPT | student DLMM,-7.602,-4.0,0.033,5.517
+G-RANDTIME,DPT | teacher T-L-fact,-6.122,-3.682,0.018,5.83
+G-RANDTIME,DPT-NS | Bayesian IMAGINE,-8.526,-4.0,0.037,9.87
+G-RANDTIME,DPT-NS | best fixed rule,-9.292,-3.668,0.043,8.0
+G-RANDTIME,"DPT-NS | full history (32, over budget; reference)",-8.586,-3.552,0.033,32.0
+G-RANDTIME,DPT-NS | point IMAGINE,-9.239,-3.668,0.043,8.053
+G-RANDTIME,DPT-NS | teacher T-L-fact,-5.534,-3.475,0.013,5.05
+S1,DPT | Bayesian IMAGINE,-3.91,-3.142,0.0,9.91
+S1,DPT | T-L-fact-lite,-4.594,-3.0,0.01,4.243
+S1,DPT | best fixed rule,-3.403,-3.0,0.0,8.0
+S1,"DPT | full history (32, over budget; reference)",-3.557,-3.0,0.003,32.0
+S1,DPT | point IMAGINE,-3.407,-3.0,0.0,8.02
+S1,DPT | student DLMM,-6.348,-3.208,0.02,4.45
+S1,DPT | teacher T-L-fact,-4.314,-3.108,0.008,5.183
+S1,DPT-NS | Bayesian IMAGINE,-4.83,-3.221,0.007,9.533
+S1,DPT-NS | best fixed rule,-4.27,-3.035,0.007,8.0
+S1,"DPT-NS | full history (32, over budget; reference)",-4.205,-3.0,0.007,32.0
+S1,DPT-NS | point IMAGINE,-4.254,-3.0,0.007,8.053
+S1,DPT-NS | teacher T-L-fact,-3.369,-3.0,0.0,4.473
+S1-NS,DPT | Bayesian IMAGINE,-6.968,-3.439,0.027,10.157
+S1-NS,DPT | T-L-fact-lite,-6.422,-3.579,0.017,5.08
+S1-NS,DPT | best fixed rule,-8.489,-3.483,0.033,8.0
+S1-NS,"DPT | full history (32, over budget; reference)",-7.28,-3.439,0.023,32.0
+S1-NS,DPT | point IMAGINE,-8.28,-3.446,0.033,8.093
+S1-NS,DPT | student DLMM,-6.333,-3.992,0.018,5.0
+S1-NS,DPT | teacher T-L-fact,-4.917,-3.547,0.005,5.875
+S1-NS,DPT-NS | Bayesian IMAGINE,-5.473,-3.511,0.013,9.833
+S1-NS,DPT-NS | best fixed rule,-6.384,-3.426,0.023,8.0
+S1-NS,"DPT-NS | full history (32, over budget; reference)",-6.403,-3.401,0.02,32.0
+S1-NS,DPT-NS | point IMAGINE,-6.771,-3.42,0.027,8.083
+S1-NS,DPT-NS | teacher T-L-fact,-4.931,-3.466,0.008,5.3
+S1-NS-short,DPT | Bayesian IMAGINE,-12.079,-4.0,0.06,9.953
+S1-NS-short,DPT | T-L-fact-lite,-8.469,-4.0,0.032,4.858
+S1-NS-short,DPT | best fixed rule,-13.605,-4.059,0.07,8.0
+S1-NS-short,"DPT | full history (32, over budget; reference)",-13.556,-4.112,0.067,32.0
+S1-NS-short,DPT | point IMAGINE,-13.123,-4.056,0.067,8.043
+S1-NS-short,DPT | student DLMM,-7.849,-4.0,0.028,6.823
+S1-NS-short,DPT | teacher T-L-fact,-7.073,-4.0,0.017,5.897
+S1-NS-short,DPT-NS | Bayesian IMAGINE,-11.177,-4.0,0.052,9.657
+S1-NS-short,DPT-NS | best fixed rule,-12.626,-4.0,0.06,8.0
+S1-NS-short,"DPT-NS | full history (32, over budget; reference)",-12.831,-4.0,0.067,32.0
+S1-NS-short,DPT-NS | point IMAGINE,-12.21,-4.0,0.057,8.043
+S1-NS-short,DPT-NS | teacher T-L-fact,-8.011,-4.0,0.023,4.76
+S1-REC,DPT | Bayesian IMAGINE,-4.213,-3.301,0.002,9.92
+S1-REC,DPT | T-L-fact-lite,-4.337,-3.0,0.005,4.713
+S1-REC,DPT | best fixed rule,-5.416,-3.0,0.017,8.0
+S1-REC,"DPT | full history (32, over budget; reference)",-5.451,-3.0,0.017,32.0
+S1-REC,DPT | point IMAGINE,-4.7,-3.0,0.01,8.083
+S1-REC,DPT | student DLMM,-6.124,-3.381,0.018,4.853
+S1-REC,DPT | teacher T-L-fact,-3.571,-3.0,0.002,5.633
+S1-REC,DPT-NS | Bayesian IMAGINE,-5.612,-3.296,0.013,9.68
+S1-REC,DPT-NS | best fixed rule,-7.011,-3.208,0.027,8.0
+S1-REC,"DPT-NS | full history (32, over budget; reference)",-6.049,-3.0,0.02,32.0
+S1-REC,DPT-NS | point IMAGINE,-6.483,-3.184,0.022,8.047
+S1-REC,DPT-NS | teacher T-L-fact,-3.905,-3.168,0.003,4.945
+S1-REC-short,DPT | Bayesian IMAGINE,-6.941,-4.0,0.023,9.947
+S1-REC-short,DPT | T-L-fact-lite,-5.616,-3.17,0.017,5.043
+S1-REC-short,DPT | best fixed rule,-7.576,-3.304,0.03,8.0
+S1-REC-short,"DPT | full history (32, over budget; reference)",-6.523,-3.311,0.023,32.0
+S1-REC-short,DPT | point IMAGINE,-7.575,-3.307,0.03,8.037
+S1-REC-short,DPT | student DLMM,-6.111,-3.455,0.015,4.787
+S1-REC-short,DPT | teacher T-L-fact,-4.682,-3.308,0.007,5.63
+S1-REC-short,DPT-NS | Bayesian IMAGINE,-6.804,-4.0,0.02,9.813
+S1-REC-short,DPT-NS | best fixed rule,-6.476,-3.517,0.017,8.0
+S1-REC-short,"DPT-NS | full history (32, over budget; reference)",-6.87,-3.566,0.02,32.0
+S1-REC-short,DPT-NS | point IMAGINE,-6.338,-3.593,0.017,8.037
+S1-REC-short,DPT-NS | teacher T-L-fact,-4.901,-3.288,0.01,4.837

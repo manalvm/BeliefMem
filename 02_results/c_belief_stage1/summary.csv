@@ -1,0 +1,8 @@
+method,J_mean,J_median,fail_rate,size,imag_minus_true
+privileged greedy oracle,-2.998,-2.596,0.002,3.091,
+T-L-fact,-4.993,-3.27,0.008,5.658,0.646
+T-L-valid,-6.091,-3.292,0.019,5.284,2.523
+T-legacy,-7.278,-4.0,0.026,5.359,3.327
+Bayesian IMAGINE,-7.413,-3.702,0.026,10.059,1.813
+point IMAGINE,-7.778,-3.328,0.031,8.057,4.82
+best fixed rule,-8.188,-3.338,0.034,8.0,

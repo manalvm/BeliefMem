@@ -1,0 +1,84 @@
+{
+ "100": {
+  "tuned_k": {
+   "25": {
+    "fifo": 15,
+    "roundrobin": 18,
+    "reward_first": 19,
+    "removal_effect": 21
+   },
+   "50": {
+    "fifo": 42,
+    "roundrobin": 18,
+    "reward_first": 44,
+    "removal_effect": 21
+   }
+  },
+  "default_rule": {
+   "25": "roundrobin_k18",
+   "50": "roundrobin_k18"
+  },
+  "delta": {
+   "point IMAGINE": 0.2,
+   "Bayesian IMAGINE": 0.2
+  },
+  "bayes_tau": 8.0,
+  "selection": {
+   "point IMAGINE": {
+    "col": "point",
+    "delta": 0.2,
+    "val_mean_J": 0.7092564823762767
+   },
+   "Bayesian IMAGINE": {
+    "col": "bayes_tau8",
+    "delta": 0.2,
+    "val_mean_J": 0.713148225758309
+   }
+  },
+  "budgets": [
+   25,
+   50
+  ]
+ },
+ "32": {
+  "tuned_k": {
+   "8": {
+    "fifo": 5,
+    "roundrobin": 7,
+    "reward_first": 1,
+    "removal_effect": 8
+   },
+   "16": {
+    "fifo": 11,
+    "roundrobin": 11,
+    "reward_first": 12,
+    "removal_effect": 15
+   }
+  },
+  "default_rule": {
+   "8": "roundrobin_k7",
+   "16": "roundrobin_k11"
+  },
+  "delta": {
+   "point IMAGINE": 0.02,
+   "Bayesian IMAGINE": 0.1
+  },
+  "bayes_tau": 32.0,
+  "selection": {
+   "point IMAGINE": {
+    "col": "point",
+    "delta": 0.02,
+    "val_mean_J": 0.6807298763701738
+   },
+   "Bayesian IMAGINE": {
+    "col": "bayes_tau32",
+    "delta": 0.1,
+    "val_mean_J": 0.686133883686843
+   }
+  },
+  "budgets": [
+   8,
+   16
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+dpt_seed,method,J_mean,J_median,fail_rate,size,imag_minus_true
+0,privileged greedy oracle,-2.89,-3.0,0.001,2.997,
+0,T-L-fact,-5.379,-3.339,0.013,5.599,0.925
+0,T-legacy,-7.466,-4.0,0.026,5.232,3.524
+0,Bayesian IMAGINE,-8.433,-3.636,0.034,9.899,2.524
+0,point IMAGINE,-9.412,-3.396,0.043,8.029,6.427
+0,best fixed rule,-9.621,-3.4,0.045,8.0,
+1,privileged greedy oracle,-3.054,-3.0,0.002,2.79,
+1,T-L-fact,-5.376,-3.368,0.014,5.07,0.807
+1,T-legacy,-7.504,-4.0,0.026,4.738,3.487
+1,Bayesian IMAGINE,-8.489,-3.573,0.036,9.897,2.588
+1,point IMAGINE,-9.271,-3.37,0.044,8.035,6.266
+1,best fixed rule,-9.443,-3.378,0.045,8.0,
+2,privileged greedy oracle,-2.924,-3.0,0.001,2.917,
+2,T-L-fact,-5.53,-3.337,0.015,5.611,1.032
+2,T-legacy,-7.154,-4.0,0.023,5.178,3.199
+2,Bayesian IMAGINE,-8.532,-3.645,0.037,9.943,2.708
+2,point IMAGINE,-9.573,-3.395,0.046,8.039,6.583
+2,best fixed rule,-9.731,-3.415,0.047,8.0,

@@ -1,0 +1,320 @@
+{
+  "label": "Experiment C Stage 0 (pre-registered): belief quality; no memory manager",
+  "tuning": {
+    "variant": "pure",
+    "val_nll_by_variant": {
+      "pure": 0.8216426968574524,
+      "residual": 0.864232063293457
+    },
+    "tau_fact": 32.0,
+    "tau_valid": 32.0,
+    "L_star": "L-fact",
+    "tune_subset_nll": {
+      "B-fact tau=16": 1.0871,
+      "B-fact tau=32": 1.0634,
+      "B-fact tau=8": 1.1497,
+      "B-fact tau=inf": 1.2255,
+      "B-valid tau=16": 1.0632,
+      "B-valid tau=32": 1.0528,
+      "B-valid tau=8": 1.1071,
+      "B-valid tau=inf": 1.1871,
+      "L-fact": 0.8697,
+      "L-valid": 0.935,
+      "O true board": 0.0652,
+      "P point": 1.2026,
+      "R legacy Bayes": 1.0813
+    }
+  },
+  "validation_summary": {
+    "B-fact": {
+      "nll_all": 1.0629,
+      "nll_obs": 0.8863,
+      "map_err_all": 5.4417,
+      "map_err_obs": 3.0867,
+      "brier_jump": 0.1468,
+      "valid_share": 0.0066,
+      "seconds": 0.0297,
+      "ece": 0.0415,
+      "regret": 2.8563,
+      "top1": 0.5483,
+      "spearman": 0.0925,
+      "J_pick": -6.784
+    },
+    "B-valid": {
+      "nll_all": 1.0533,
+      "nll_obs": 0.8462,
+      "map_err_all": 5.3817,
+      "map_err_obs": 3.0033,
+      "brier_jump": 0.1478,
+      "valid_share": 1.0,
+      "seconds": 0.0831,
+      "ece": 0.0613,
+      "regret": 3.1092,
+      "top1": 0.5683,
+      "spearman": 0.1328,
+      "J_pick": -7.0369
+    },
+    "L-fact": {
+      "nll_all": 0.8697,
+      "nll_obs": 0.6312,
+      "map_err_all": 4.3283,
+      "map_err_obs": 1.98,
+      "brier_jump": 0.1179,
+      "valid_share": 0.0244,
+      "seconds": 0.0053,
+      "ece": 0.0529,
+      "regret": 2.1896,
+      "top1": 0.6025,
+      "spearman": 0.2695,
+      "J_pick": -6.1173
+    },
+    "L-valid": {
+      "nll_all": 0.935,
+      "nll_obs": 0.6871,
+      "map_err_all": 4.3517,
+      "map_err_obs": 1.9983,
+      "brier_jump": 0.1184,
+      "valid_share": 1.0,
+      "seconds": 0.057,
+      "ece": 0.0458,
+      "regret": 1.6522,
+      "top1": 0.6333,
+      "spearman": 0.3018,
+      "J_pick": -5.5799
+    },
+    "O true board": {
+      "nll_all": 0.0652,
+      "nll_obs": 0.0652,
+      "map_err_all": 0.0,
+      "map_err_obs": 0.0,
+      "brier_jump": 0.0031,
+      "valid_share": 1.0,
+      "seconds": 0.0,
+      "ece": 0.0631,
+      "regret": 0.0095,
+      "top1": 0.9608,
+      "spearman": 0.9811,
+      "J_pick": -3.9372
+    },
+    "P point": {
+      "nll_all": 1.2026,
+      "nll_obs": 1.1153,
+      "map_err_all": 5.3133,
+      "map_err_obs": 2.9717,
+      "brier_jump": 0.1646,
+      "valid_share": 0.0133,
+      "seconds": 0.0,
+      "ece": 0.1267,
+      "regret": 4.4223,
+      "top1": 0.5983,
+      "spearman": 0.2949,
+      "J_pick": -8.35
+    },
+    "R legacy Bayes": {
+      "nll_all": 1.0813,
+      "nll_obs": 0.9613,
+      "map_err_all": 5.4483,
+      "map_err_obs": 3.1017,
+      "brier_jump": 0.1482,
+      "valid_share": 0.0102,
+      "seconds": 0.0007,
+      "ece": 0.035,
+      "regret": 3.0216,
+      "top1": 0.545,
+      "spearman": 0.1008,
+      "J_pick": -6.9492
+    }
+  },
+  "test_summary": {
+    "B-fact": {
+      "nll_all": 1.046,
+      "nll_obs": 0.8565,
+      "map_err_all": 5.334,
+      "map_err_obs": 2.962,
+      "brier_jump": 0.1438,
+      "valid_share": 0.0085,
+      "seconds": 0.0294,
+      "ece": 0.0411,
+      "regret": 2.9843,
+      "top1": 0.5343,
+      "spearman": 0.0714,
+      "J_pick": -8.059
+    },
+    "B-valid": {
+      "nll_all": 1.0345,
+      "nll_obs": 0.8166,
+      "map_err_all": 5.3073,
+      "map_err_obs": 2.9233,
+      "brier_jump": 0.1433,
+      "valid_share": 1.0,
+      "seconds": 0.0831,
+      "ece": 0.0557,
+      "regret": 2.6717,
+      "top1": 0.5433,
+      "spearman": 0.0883,
+      "J_pick": -7.7464
+    },
+    "L-fact": {
+      "nll_all": 0.8612,
+      "nll_obs": 0.6217,
+      "map_err_all": 4.3193,
+      "map_err_obs": 1.964,
+      "brier_jump": 0.1177,
+      "valid_share": 0.0268,
+      "seconds": 0.0045,
+      "ece": 0.0523,
+      "regret": 2.1874,
+      "top1": 0.6033,
+      "spearman": 0.2527,
+      "J_pick": -7.2621
+    },
+    "L-valid": {
+      "nll_all": 0.9236,
+      "nll_obs": 0.6689,
+      "map_err_all": 4.3373,
+      "map_err_obs": 1.9733,
+      "brier_jump": 0.1183,
+      "valid_share": 1.0,
+      "seconds": 0.0565,
+      "ece": 0.0445,
+      "regret": 2.052,
+      "top1": 0.6153,
+      "spearman": 0.2802,
+      "J_pick": -7.1267
+    },
+    "O true board": {
+      "nll_all": 0.0652,
+      "nll_obs": 0.0652,
+      "map_err_all": 0.0,
+      "map_err_obs": 0.0,
+      "brier_jump": 0.0031,
+      "valid_share": 1.0,
+      "seconds": 0.0,
+      "ece": 0.0631,
+      "regret": 0.0165,
+      "top1": 0.9733,
+      "spearman": 0.9806,
+      "J_pick": -5.0911
+    },
+    "P point": {
+      "nll_all": 1.1845,
+      "nll_obs": 1.0919,
+      "map_err_all": 5.2287,
+      "map_err_obs": 2.876,
+      "brier_jump": 0.1622,
+      "valid_share": 0.008,
+      "seconds": 0.0,
+      "ece": 0.1237,
+      "regret": 3.306,
+      "top1": 0.591,
+      "spearman": 0.2614,
+      "J_pick": -8.3807
+    },
+    "R legacy Bayes": {
+      "nll_all": 1.0502,
+      "nll_obs": 0.9127,
+      "map_err_all": 5.2993,
+      "map_err_obs": 2.9373,
+      "brier_jump": 0.1435,
+      "valid_share": 0.0105,
+      "seconds": 0.0007,
+      "ece": 0.0291,
+      "regret": 2.4917,
+      "top1": 0.5327,
+      "spearman": 0.071,
+      "J_pick": -7.5664
+    }
+  },
+  "primary_test": {
+    "L-fact vs B-valid": {
+      "regret_reduction": 0.4842966010429082,
+      "ci95": [
+        -0.07480111467578185,
+        1.0671951198285794
+      ],
+      "p_boot": 0.09479052094790522,
+      "nll_L*": 0.8611888625716354,
+      "nll_B-valid": 1.0345145445145603,
+      "p_holm": 0.09479052094790522
+    },
+    "L-fact vs B-fact": {
+      "regret_reduction": 0.7968740622060179,
+      "ci95": [
+        0.07532263299700738,
+        1.5214850850454285
+      ],
+      "p_boot": 0.027997200279972004,
+      "nll_L*": 0.8611888625716354,
+      "nll_B-fact": 1.0460295373917352,
+      "p_holm": 0.05599440055994401
+    }
+  },
+  "DECISION": "NO-GO",
+  "factorial_test": {
+    "regret": {
+      "layout effect within Bayes (fact - valid)": [
+        0.31257746116310964,
+        -0.16715073134527264,
+        0.8259015001486503
+      ],
+      "layout effect within learned (fact - valid)": [
+        0.13541781595637714,
+        -0.29260585819546836,
+        0.5806278236161911
+      ],
+      "learning effect, factorized (Bayes - learned)": [
+        0.7968740622060179,
+        0.07532263299700738,
+        1.5214850850454285
+      ],
+      "learning effect, valid (Bayes - learned)": [
+        0.6197144169992853,
+        0.15238473854789344,
+        1.1220704425121795
+      ],
+      "B-valid vs legacy R (R - B-valid)": [
+        -0.1799616035313516,
+        -0.8820197733985172,
+        0.47968650696917287
+      ],
+      "B-valid vs point P (P - B-valid)": [
+        0.6343247222693335,
+        0.03792814589256407,
+        1.2788756823362146
+      ]
+    },
+    "nll": {
+      "layout effect within Bayes (fact - valid)": [
+        0.011514992877174678,
+        0.004469279545566039,
+        0.018513799073529475
+      ],
+      "layout effect within learned (fact - valid)": [
+        -0.062403003697581096,
+        -0.0687563287825829,
+        -0.056189382496069196
+      ],
+      "learning effect, factorized (Bayes - learned)": [
+        0.1848406748200998,
+        0.17474036058328068,
+        0.19506667887069531
+      ],
+      "learning effect, valid (Bayes - learned)": [
+        0.11092267824534396,
+        0.099251024996896,
+        0.12237713148341259
+      ],
+      "B-valid vs legacy R (R - B-valid)": [
+        0.015656143998567497,
+        0.004677390424418402,
+        0.02688744225394541
+      ],
+      "B-valid vs point P (P - B-valid)": [
+        0.14994816362651034,
+        0.1381521636227763,
+        0.16182478551987198
+      ]
+    }
+  },
+  "minutes_total": 33.6
+}

@@ -1,0 +1,13 @@
+method,subset,top1_near_optimal,n_states
+chance,all states,0.7640262387772306,1600
+chance,decisive states,0.06861241706566391,188
+decision_head,all states,0.9139583333333333,1600
+decision_head,decisive states,0.49129990379990374,188
+C3_marginal_head,all states,0.75625,1600
+C3_marginal_head,decisive states,0.39488636363636365,188
+fifo,all states,0.798125,1600
+fifo,decisive states,0.07234848484848486,188
+dedup_latest,all states,0.798125,1600
+dedup_latest,decisive states,0.07234848484848486,188
+jump_priority,all states,0.684375,1600
+jump_priority,decisive states,0.33510101010101007,188

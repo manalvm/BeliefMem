@@ -1,0 +1,170 @@
+{
+  "label": "FINAL TEST (evaluated once, all settings frozen from val-select); model-based selection",
+  "frozen": {
+    "default_rule": {
+      "8": [
+        "jump_priority",
+        8
+      ],
+      "16": [
+        "jump_priority",
+        8
+      ]
+    },
+    "tuned_k": {
+      "8": {
+        "fifo": 8,
+        "dedup_latest": 8,
+        "jump_priority": 8,
+        "removal_effect": 8
+      },
+      "16": {
+        "fifo": 14,
+        "dedup_latest": 12,
+        "jump_priority": 8,
+        "removal_effect": 10
+      }
+    },
+    "selection": {
+      "point IMAGINE": {
+        "method": "point",
+        "tau": null,
+        "beta": 0.0,
+        "delta": 2.0,
+        "val_select_mean_J": -6.8708246172062175
+      },
+      "Bayes-mean IMAGINE": {
+        "method": "bayes",
+        "tau": 16.0,
+        "beta": 0.0,
+        "delta": 0.0,
+        "val_select_mean_J": -6.424960908099172
+      },
+      "Bayes-LCB IMAGINE": {
+        "method": "bayes",
+        "tau": 16.0,
+        "beta": 0.0,
+        "delta": 0.0,
+        "val_select_mean_J": -6.424960908099172
+      }
+    }
+  },
+  "contrasts": {
+    "pooled": {
+      "PRIMARY Bayes - best fixed rule": {
+        "dJ": 0.47,
+        "ci": [
+          -0.336,
+          1.315
+        ]
+      },
+      "Bayes - point IMAGINE": {
+        "dJ": 0.074,
+        "ci": [
+          -0.668,
+          0.863
+        ]
+      },
+      "point IMAGINE - best fixed rule": {
+        "dJ": 0.396,
+        "ci": [
+          0.108,
+          0.744
+        ]
+      }
+    },
+    "original_B8": {
+      "PRIMARY Bayes - best fixed rule": {
+        "dJ": 0.552,
+        "ci": [
+          -0.317,
+          1.449
+        ]
+      },
+      "Bayes - point IMAGINE": {
+        "dJ": 0.144,
+        "ci": [
+          -0.704,
+          1.016
+        ]
+      },
+      "point IMAGINE - best fixed rule": {
+        "dJ": 0.409,
+        "ci": [
+          0.076,
+          0.822
+        ]
+      }
+    },
+    "original_B16": {
+      "PRIMARY Bayes - best fixed rule": {
+        "dJ": 1.01,
+        "ci": [
+          -0.057,
+          2.099
+        ]
+      },
+      "Bayes - point IMAGINE": {
+        "dJ": 0.635,
+        "ci": [
+          -0.324,
+          1.594
+        ]
+      },
+      "point IMAGINE - best fixed rule": {
+        "dJ": 0.375,
+        "ci": [
+          0.053,
+          0.783
+        ]
+      }
+    },
+    "short_B8": {
+      "PRIMARY Bayes - best fixed rule": {
+        "dJ": 0.499,
+        "ci": [
+          -1.036,
+          2.108
+        ]
+      },
+      "Bayes - point IMAGINE": {
+        "dJ": 0.001,
+        "ci": [
+          -1.54,
+          1.584
+        ]
+      },
+      "point IMAGINE - best fixed rule": {
+        "dJ": 0.497,
+        "ci": [
+          0.001,
+          1.155
+        ]
+      }
+    },
+    "short_B16": {
+      "PRIMARY Bayes - best fixed rule": {
+        "dJ": -0.492,
+        "ci": [
+          -1.761,
+          0.776
+        ]
+      },
+      "Bayes - point IMAGINE": {
+        "dJ": -0.799,
+        "ci": [
+          -2.086,
+          0.408
+        ]
+      },
+      "point IMAGINE - best fixed rule": {
+        "dJ": 0.307,
+        "ci": [
+          -0.0,
+          0.809
+        ]
+      }
+    }
+  },
+  "PRIMARY_CONFIRMED": false
+}

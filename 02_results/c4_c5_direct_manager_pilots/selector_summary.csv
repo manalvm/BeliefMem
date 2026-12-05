@@ -1,0 +1,21 @@
+B,label,J_mean,J_median,fail_rate,size,pick_near_best
+8,greedy oracle,-3.418,-2.65,0.01,2.66,
+8,best candidate (privileged),-3.487,-3.0,0.0,7.25,1.0
+8,IMAGINE (no fallback),-6.422,-3.159,0.03,6.83,0.74
+8,SELECT (no fallback),-6.454,-3.159,0.03,7.25,0.68
+8,"IMAGINE (no learning, fallback)",-6.842,-3.153,0.03,6.13,0.69
+8,"SELECT (learned, fallback)",-6.947,-3.188,0.03,6.06,0.65
+8,jump_priority (B),-7.251,-3.288,0.03,8.0,
+8,best fixed rule (default),-7.305,-3.188,0.03,6.0,0.64
+8,"DAgger round 1, STOP (seed avg)",-8.11,-3.673,0.03,5.723,
+8,C3 head (fill B),-11.305,-3.709,0.06,8.0,
+16,greedy oracle,-3.369,-2.537,0.01,4.13,
+16,best candidate (privileged),-3.741,-3.0,0.01,12.65,1.0
+16,"IMAGINE (no learning, fallback)",-5.264,-3.079,0.02,11.62,0.68
+16,"SELECT (learned, fallback)",-5.682,-3.556,0.02,11.89,0.56
+16,IMAGINE (no fallback),-6.507,-3.159,0.03,10.65,0.62
+16,best fixed rule (default),-6.571,-3.556,0.03,12.0,0.56
+16,jump_priority (B),-7.286,-3.187,0.03,16.0,
+16,SELECT (no fallback),-7.631,-3.212,0.04,10.14,0.6
+16,"DAgger round 1, STOP (seed avg)",-8.319,-3.656,0.03,7.363,
+16,C3 head (fill B),-9.17,-3.579,0.04,16.0,

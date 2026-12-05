@@ -1,0 +1,73 @@
+dpt_seed,group,B,method,J_mean,J_median,fail_rate,size,imag_minus_true
+0,original,8,Bayesian IMAGINE,-6.89,-3.436,0.023,8.0,1.063
+0,original,8,T-L-fact,-4.811,-3.211,0.01,4.532,0.756
+0,original,8,T-legacy,-5.994,-3.835,0.018,4.214,2.011
+0,original,8,best fixed rule,-8.44,-3.217,0.038,8.0,
+0,original,8,point IMAGINE,-8.094,-3.221,0.034,8.0,5.062
+0,original,8,privileged greedy oracle,-2.92,-2.8,0.001,2.568,
+0,original,16,Bayesian IMAGINE,-6.723,-3.325,0.023,11.758,0.976
+0,original,16,T-L-fact,-4.7,-3.205,0.01,6.62,0.776
+0,original,16,T-legacy,-6.223,-3.772,0.02,6.363,2.312
+0,original,16,best fixed rule,-8.44,-3.217,0.038,8.0,
+0,original,16,point IMAGINE,-8.119,-3.218,0.034,8.06,5.127
+0,original,16,privileged greedy oracle,-2.758,-2.695,0.0,3.4,
+0,short,8,Bayesian IMAGINE,-10.304,-4.0,0.045,8.0,4.109
+0,short,8,T-L-fact,-6.322,-3.942,0.017,4.615,1.091
+0,short,8,T-legacy,-9.467,-4.0,0.037,4.248,5.491
+0,short,8,best fixed rule,-11.394,-4.0,0.057,8.0,
+0,short,8,point IMAGINE,-11.373,-4.0,0.057,8.0,8.429
+0,short,8,privileged greedy oracle,-3.084,-3.0,0.002,2.443,
+0,short,16,Bayesian IMAGINE,-11.442,-4.0,0.055,11.86,5.452
+0,short,16,T-L-fact,-6.308,-3.792,0.017,6.653,1.238
+0,short,16,T-legacy,-9.535,-4.0,0.038,6.043,5.645
+0,short,16,best fixed rule,-11.394,-4.0,0.057,8.0,
+0,short,16,point IMAGINE,-11.37,-4.0,0.057,8.053,8.422
+0,short,16,privileged greedy oracle,-2.846,-3.0,0.0,3.59,
+1,original,8,Bayesian IMAGINE,-6.918,-3.419,0.024,8.0,1.029
+1,original,8,T-L-fact,-4.912,-3.258,0.012,4.156,0.805
+1,original,8,T-legacy,-5.726,-3.641,0.014,3.847,1.679
+1,original,8,best fixed rule,-8.068,-3.241,0.037,8.0,
+1,original,8,point IMAGINE,-7.802,-3.241,0.034,8.0,4.802
+1,original,8,privileged greedy oracle,-2.945,-3.0,0.001,2.391,
+1,original,16,Bayesian IMAGINE,-6.413,-3.3,0.022,11.727,0.628
+1,original,16,T-L-fact,-4.879,-3.243,0.012,5.92,0.878
+1,original,16,T-legacy,-5.829,-3.585,0.016,5.723,1.848
+1,original,16,best fixed rule,-8.068,-3.241,0.037,8.0,
+1,original,16,point IMAGINE,-7.802,-3.241,0.034,8.067,4.824
+1,original,16,privileged greedy oracle,-2.897,-3.0,0.001,3.227,
+1,short,8,Bayesian IMAGINE,-10.973,-4.0,0.053,8.0,4.879
+1,short,8,T-L-fact,-6.219,-3.858,0.017,4.252,0.82
+1,short,8,T-legacy,-10.111,-4.0,0.043,3.835,6.06
+1,short,8,best fixed rule,-11.505,-4.0,0.058,8.0,
+1,short,8,point IMAGINE,-11.5,-4.0,0.058,8.0,8.414
+1,short,8,privileged greedy oracle,-3.373,-3.0,0.003,2.25,
+1,short,16,Bayesian IMAGINE,-11.473,-4.0,0.057,11.893,5.577
+1,short,16,T-L-fact,-5.974,-3.834,0.015,5.983,0.69
+1,short,16,T-legacy,-10.074,-4.0,0.043,5.498,6.082
+1,short,16,best fixed rule,-11.505,-4.0,0.058,8.0,
+1,short,16,point IMAGINE,-11.449,-4.0,0.058,8.077,8.476
+1,short,16,privileged greedy oracle,-3.134,-3.0,0.002,3.275,
+2,original,8,Bayesian IMAGINE,-7.165,-3.462,0.028,8.0,1.342
+2,original,8,T-L-fact,-4.957,-3.259,0.012,4.376,0.871
+2,original,8,T-legacy,-5.6,-3.621,0.014,4.033,1.635
+2,original,8,best fixed rule,-8.372,-3.262,0.037,8.0,
+2,original,8,point IMAGINE,-8.108,-3.26,0.034,8.0,5.074
+2,original,8,privileged greedy oracle,-2.82,-3.0,0.0,2.371,
+2,original,16,Bayesian IMAGINE,-6.693,-3.332,0.023,11.973,1.075
+2,original,16,T-L-fact,-4.84,-3.244,0.011,6.73,0.885
+2,original,16,T-legacy,-5.73,-3.636,0.016,6.378,1.825
+2,original,16,best fixed rule,-8.372,-3.262,0.037,8.0,
+2,original,16,point IMAGINE,-8.14,-3.259,0.034,8.089,5.132
+2,original,16,privileged greedy oracle,-2.765,-2.986,0.0,3.432,
+2,short,8,Bayesian IMAGINE,-10.668,-4.0,0.053,8.0,4.589
+2,short,8,T-L-fact,-6.22,-3.724,0.018,4.595,0.943
+2,short,8,T-legacy,-9.283,-4.0,0.035,4.055,5.27
+2,short,8,best fixed rule,-11.771,-3.863,0.063,8.0,
+2,short,8,point IMAGINE,-11.744,-3.83,0.063,8.0,8.798
+2,short,8,privileged greedy oracle,-3.342,-3.0,0.003,2.35,
+2,short,16,Bayesian IMAGINE,-11.208,-4.0,0.055,11.757,5.324
+2,short,16,T-L-fact,-6.736,-3.755,0.023,6.8,1.583
+2,short,16,T-legacy,-9.491,-4.0,0.037,6.217,5.537
+2,short,16,best fixed rule,-11.771,-3.863,0.063,8.0,
+2,short,16,point IMAGINE,-11.75,-3.858,0.063,8.063,8.807
+2,short,16,privileged greedy oracle,-2.904,-3.0,0.0,3.53,

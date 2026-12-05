@@ -1,0 +1,27 @@
+B,family,J_mean,J_median,fail_rate,size
+8,C3 head (fill B),-11.305,-3.709,0.06,8.0
+8,DH (STOP),-12.062,-3.699,0.06,2.153
+8,DH-fill,-9.059,-3.65,0.05,8.0
+8,best tuned heuristic,-7.305,-3.188,0.03,6.0
+8,dedup_latest (tuned k),-9.543,-4.0,0.04,8.0
+8,fifo (tuned k),-8.49,-4.0,0.03,8.0
+8,greedy oracle,-3.418,-2.65,0.01,2.66
+8,jump_priority (B),-7.251,-3.288,0.03,8.0
+8,jump_priority (tuned k),-7.305,-3.188,0.03,6.0
+8,random,-12.962,-4.932,0.04,8.0
+8,removal_effect (B),-10.795,-3.314,0.06,8.0
+8,removal_effect (tuned k),-10.559,-3.314,0.06,7.0
+16,C3 head (fill B),-9.17,-3.579,0.04,16.0
+16,DH (STOP),-12.062,-3.699,0.06,2.153
+16,DH-fill,-10.231,-3.505,0.04,16.0
+16,best tuned heuristic,-6.571,-3.556,0.03,12.0
+16,dedup_latest (B),-6.871,-3.429,0.03,16.0
+16,dedup_latest (tuned k),-6.571,-3.556,0.03,12.0
+16,fifo (B),-9.04,-3.405,0.05,16.0
+16,fifo (tuned k),-8.268,-4.0,0.04,13.0
+16,greedy oracle,-3.369,-2.537,0.01,4.13
+16,jump_priority (B),-7.286,-3.187,0.03,16.0
+16,jump_priority (tuned k),-7.305,-3.188,0.03,6.0
+16,random,-10.578,-4.792,0.03,16.0
+16,removal_effect (B),-8.043,-3.29,0.04,16.0
+16,removal_effect (tuned k),-10.559,-3.314,0.06,7.0

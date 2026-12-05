@@ -1,0 +1,14 @@
+label,J_mean,J_median,fail_rate,size
+DPT | Bayesian IMAGINE,-6.605,-3.93,0.022,9.997
+DPT | T-L-fact-lite,-5.887,-3.395,0.017,5.286
+DPT | best fixed rule,-6.655,-3.313,0.023,8.0
+"DPT | full history (32, over budget; reference)",-6.714,-3.281,0.025,32.0
+DPT | point IMAGINE,-6.257,-3.302,0.021,8.047
+DPT | student DLMM,-6.58,-4.0,0.018,5.608
+DPT | teacher T-L-fact,-5.915,-3.446,0.019,6.146
+"DPT | teacher T-L-fact, true current slip (reference)",-5.642,-3.433,0.017,5.833
+DPT-NS | Bayesian IMAGINE,-6.131,-4.0,0.018,9.928
+DPT-NS | best fixed rule,-6.757,-3.343,0.025,8.0
+"DPT-NS | full history (32, over budget; reference)",-6.871,-3.315,0.025,32.0
+DPT-NS | point IMAGINE,-6.835,-3.343,0.026,8.045
+DPT-NS | teacher T-L-fact,-5.283,-3.548,0.012,5.409

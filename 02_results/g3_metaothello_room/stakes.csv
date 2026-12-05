@@ -1,0 +1,10 @@
+true,believed,illegal_pct,regret_if_legal,same_move_pct,n
+classic,classic,0.0,0.0,100.0,100
+classic,delflank,7.0,1.51,46.0,100
+classic,nomidflip,0.0,0.6,72.0,100
+delflank,classic,80.0,0.0,20.0,100
+delflank,delflank,0.0,0.0,100.0,100
+delflank,nomidflip,79.0,0.1,19.0,100
+nomidflip,classic,0.0,0.68,64.0,100
+nomidflip,delflank,6.0,1.23,36.0,100
+nomidflip,nomidflip,0.0,0.0,100.0,100

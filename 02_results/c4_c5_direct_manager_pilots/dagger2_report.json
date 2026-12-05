@@ -1,0 +1,90 @@
+{
+  "label": "EXPLORATORY - DAgger round 2, run despite the failed step-0a+ gate; C3 training boards only",
+  "k_min_tuned_on_boards_200_299": {
+    "R0_B8": 6,
+    "R0_B16": 6,
+    "D1_B8": 8,
+    "D1_B16": 8,
+    "D2_B8": 8,
+    "D2_B16": 8
+  },
+  "contrasts_pooled_B8_B16": {
+    "D2 STOP - D1 STOP": {
+      "dJ": -1.98,
+      "ci": [
+        -4.698,
+        0.308
+      ]
+    },
+    "D2 fill-B - D1 fill-B": {
+      "dJ": -0.779,
+      "ci": [
+        -3.213,
+        1.269
+      ]
+    },
+    "D2 safeguard - D1 safeguard": {
+      "dJ": -0.679,
+      "ci": [
+        -3.136,
+        1.444
+      ]
+    },
+    "D2 STOP - best tuned-k rule": {
+      "dJ": -3.257,
+      "ci": [
+        -6.934,
+        -0.123
+      ]
+    },
+    "D2 safeguard - best tuned-k rule": {
+      "dJ": -2.382,
+      "ci": [
+        -5.725,
+        0.431
+      ]
+    },
+    "D2 fill-B - best tuned-k rule": {
+      "dJ": -2.208,
+      "ci": [
+        -5.516,
+        0.56
+      ]
+    },
+    "D2 STOP - jump_priority (B)": {
+      "dJ": -2.926,
+      "ci": [
+        -6.535,
+        0.173
+      ]
+    },
+    "D2 safeguard - jump_priority (B)": {
+      "dJ": -2.051,
+      "ci": [
+        -5.325,
+        0.753
+      ]
+    },
+    "D2 STOP - C3 head (fill B)": {
+      "dJ": 0.042,
+      "ci": [
+        -3.729,
+        3.927
+      ]
+    },
+    "D2 safeguard - C3 head (fill B)": {
+      "dJ": 0.917,
+      "ci": [
+        -2.56,
+        4.554
+      ]
+    },
+    "D2 STOP - R0 STOP": {
+      "dJ": 1.867,
+      "ci": [
+        -1.658,
+        5.253
+      ]
+    }
+  }
+}

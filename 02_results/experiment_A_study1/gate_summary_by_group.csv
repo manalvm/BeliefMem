@@ -1,0 +1,25 @@
+group,B,method,J_mean,J_median,fail_rate,fallback_rate,n
+original,8,Bayes-LCB IMAGINE,-4.754,-3.406,0.007,0.381,720
+original,8,Bayes-mean IMAGINE,-4.754,-3.406,0.007,0.381,720
+original,8,best candidate (privileged),-3.755,-3.0,0.004,,720
+original,8,best fixed rule,-6.171,-3.209,0.019,,720
+original,8,point IMAGINE,-5.664,-3.209,0.015,0.986,720
+original,8,point IMAGINE (no fallback),-5.473,-3.17,0.014,0.636,720
+original,16,Bayes-LCB IMAGINE,-5.113,-3.294,0.011,0.299,720
+original,16,Bayes-mean IMAGINE,-5.113,-3.294,0.011,0.299,720
+original,16,best candidate (privileged),-3.488,-3.0,0.003,,720
+original,16,best fixed rule,-6.171,-3.209,0.019,,720
+original,16,point IMAGINE,-5.676,-3.207,0.015,0.985,720
+original,16,point IMAGINE (no fallback),-5.397,-3.17,0.012,0.522,720
+short,8,Bayes-LCB IMAGINE,-7.943,-3.96,0.029,0.365,480
+short,8,Bayes-mean IMAGINE,-7.943,-3.96,0.029,0.365,480
+short,8,best candidate (privileged),-5.144,-3.182,0.012,,480
+short,8,best fixed rule,-9.469,-3.916,0.042,,480
+short,8,point IMAGINE,-9.132,-3.916,0.04,0.977,480
+short,8,point IMAGINE (no fallback),-8.287,-3.716,0.031,0.6,480
+short,16,Bayes-LCB IMAGINE,-7.801,-4.0,0.027,0.283,480
+short,16,Bayes-mean IMAGINE,-7.801,-4.0,0.027,0.283,480
+short,16,best candidate (privileged),-4.706,-3.175,0.008,,480
+short,16,best fixed rule,-9.469,-3.916,0.042,,480
+short,16,point IMAGINE,-9.186,-3.916,0.04,0.979,480
+short,16,point IMAGINE (no fallback),-9.007,-4.0,0.035,0.471,480

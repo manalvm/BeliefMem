@@ -1,0 +1,51 @@
+# Phase 2 / E0 non-neural oracle-gap pilot (BayesPlanner agent). Mirrors proposal §13.
+full:
+  board_sizes: [30]
+  slip_p: [0.0, 0.1, 0.2]
+  settings: [S1, S1-NS, S1-REC]   # stationary; A->B (current B); A->B->A (current A)
+  history_sizes: [16, 64]         # 16 = exact-oracle regime, 64 = approximate-oracle regime
+  budgets: [4, 8, 16, 32]
+  exact_max_H: 16
+  exact_max_B: 8                  # at p = 0
+  exact_max_B_slip: 4             # at p > 0 (exact B=8 costs ~35 s/board with slips)
+  beam_width: 4
+  random_samples: 64
+  banzhaf_budgets: [4, 8]
+  banzhaf_samples: 32
+  n_val_boards: 50                # used ONLY to choose the best heuristic h*
+  n_test_boards: 100
+quick:
+  board_sizes: [30]
+  slip_p: [0.0, 0.2]
+  settings: [S1, S1-NS]
+  history_sizes: [16]
+  budgets: [4]
+  exact_max_H: 16
+  exact_max_B: 4
+  beam_width: 2
+  random_samples: 8
+  banzhaf_budgets: [4]
+  banzhaf_samples: 4
+  n_val_boards: 3
+  n_test_boards: 5
+
+gate:                              # Go/No-Go G1 (decision D12)
+  rho_threshold: 0.10
+  ci_level: 0.95
+
+# Phase 4 / C1 with the frozen DPT (run on Kaggle GPU; reduced to fit the free tier).
+dpt:
+  board_sizes: [30]
+  slip_p: [0.0, 0.1, 0.2]
+  settings: [S1, S1-NS, S1-REC]
+  history_sizes: [16, 32]          # DPT context length is 32
+  budgets: [4, 8, 16]
+  exact_max_H: 16
+  exact_max_B: 4                   # exact enumeration only at B=4 for the DPT (cost)
+  exact_max_B_slip: 4
+  beam_width: 2
+  random_samples: 32
+  banzhaf_budgets: [4]
+  banzhaf_samples: 16
+  n_val_boards: 25
+  n_test_boards: 50

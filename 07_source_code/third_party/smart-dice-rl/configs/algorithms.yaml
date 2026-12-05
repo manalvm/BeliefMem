@@ -1,0 +1,26 @@
+# Tabular algorithm hyperparameters (shared by Q-Learning, SARSA and Expected SARSA so that
+# comparisons are fair). Every value is explicit -- there are no hidden defaults in the code paths
+# used by the experiment scripts.
+
+algorithms: [q_learning, sarsa, expected_sarsa]
+
+defaults:
+  alpha: 0.1                    # learning rate
+  gamma: 0.99                   # discount factor
+  epsilon_start: 1.0
+  epsilon_min: 0.01
+  q_init: 0.0
+  bootstrap_on_truncation: true # time-limit truncation is not an MDP terminal -> bootstrap from s'
+
+# epsilon decays once per training episode: eps <- max(epsilon_min, eps * epsilon_decay).
+# epsilon_decay = exp(ln(epsilon_min / epsilon_start) / (0.7 * E)) so that epsilon reaches its
+# minimum after 70% of the E episodes of a training budget (static run, or one dynamic segment).
+epsilon_decay:
+  static:
+    30: 0.997809    # E = 3000
+    50: 0.998685    # E = 5000
+    100: 0.999342   # E = 10000
+  dynamic:          # per-segment budget E (see experiments.yaml)
+    30: 0.995624    # E = 1500
+    50: 0.997372    # E = 2500
+    100: 0.998685   # E = 5000

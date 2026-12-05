@@ -1,0 +1,60 @@
+{
+ "mode": "quick",
+ "cfg": {
+  "games": 100,
+  "inst": 100,
+  "pos": 100,
+  "seed": 9970000,
+  "xgames": 5
+ },
+ "crosscheck": {
+  "status": "not run"
+ },
+ "summary": {
+  "H32": {
+   "room_vs_point_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    0.0
+   ]
+  },
+  "H100": {
+   "room_vs_point_pct": 0.0,
+   "ci95_pct": [
+    0.0,
+    0.0
+   ]
+  },
+  "decision_H32": "NO-GO (belief part)",
+  "darkroom_reference_pct": {
+   "H32": 0.5,
+   "H100": 3.6
+  }
+ },
+ "pooled": [
+  {
+   "H": 32,
+   "identifiable": 90.2,
+   "point_ok": 90.4,
+   "point_elim_ok": 90.4,
+   "bayes16_ok": 88.6,
+   "bayesinf_ok": 58.6,
+   "room_vs_point": 0.0,
+   "room_vs_point_elim": 0.0,
+   "room_vs_bayes16": 4.2,
+   "room_vs_bayesinf": 34.4
+  },
+  {
+   "H": 100,
+   "identifiable": 90.8,
+   "point_ok": 90.8,
+   "point_elim_ok": 90.8,
+   "bayes16_ok": 87.6,
+   "bayesinf_ok": 59.8,
+   "room_vs_point": 0.0,
+   "room_vs_point_elim": 0.0,
+   "room_vs_bayes16": 5.8,
+   "room_vs_bayesinf": 34.2
+  }
+ ]
+}

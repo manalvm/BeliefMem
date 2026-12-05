@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-dice-rl"
+version = "1.0.0"
+description = "Smart Dice Board Game (Snakes & Ladders) - tabular RL course project with static and dynamic boards"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "matplotlib>=3.8", "gymnasium>=0.29", "PyYAML>=6.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+# third-party noise only: matplotlib calling deprecated pyparsing APIs (seen on Kaggle images)
+filterwarnings = ["ignore:.*deprecated - use.*:DeprecationWarning:matplotlib.*"]

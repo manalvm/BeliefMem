@@ -1,0 +1,149 @@
+{
+ "label": "G-SLIPSHIFT (pre-registered: G_SLIPSHIFT.md)",
+ "mode": "full",
+ "primary": {
+  "H1 slip shift: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 0.342689320177299,
+   "ci95": [
+    -0.8362063306901433,
+    1.5476020873464367
+   ],
+   "p_two": 0.57994200579942,
+   "p_holm": 0.57994200579942,
+   "supported": false
+  },
+  "H2 slip shift: DPT + T-L-fact - DPT-NS + best fixed rule": {
+   "d": 0.8420332366154136,
+   "ci95": [
+    -0.18397123714892777,
+    1.9163947199291536
+   ],
+   "p_two": 0.1095890410958904,
+   "p_holm": 0.2191780821917808,
+   "supported": false
+  }
+ },
+ "VERDICT": {
+  "H1 slip shift: DPT T-L-fact - DPT point IMAGINE": "NOT SUPPORTED",
+  "H2 slip shift: DPT + T-L-fact - DPT-NS + best fixed rule": "NOT SUPPORTED"
+ },
+ "descriptive": {
+  "G-SLIP: DPT T-L-fact - DPT point IMAGINE": {
+   "d": -0.11641188686597383,
+   "ci95": [
+    -0.811587444317253,
+    0.7015386204869148
+   ],
+   "p_two": 0.7219278072192781
+  },
+  "G-SLIP-LAYOUT: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 0.8017905272205713,
+   "ci95": [
+    -1.4979967444718298,
+    3.119649927578995
+   ],
+   "p_two": 0.5005499450054994
+  },
+  "p 0.2 -> 0: DPT T-L-fact - DPT point IMAGINE": {
+   "d": -0.3375,
+   "ci95": [
+    -3.4725624999999996,
+    2.7375
+   ],
+   "p_two": 0.8189181081891811
+  },
+  "p 0 -> 0.1: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 1.4132026747335047,
+   "ci95": [
+    0.012392276393588263,
+    3.016178704650015
+   ],
+   "p_two": 0.047995200479952004
+  },
+  "p 0 -> 0.2: DPT T-L-fact - DPT point IMAGINE": {
+   "d": -0.04763471420160845,
+   "ci95": [
+    -0.9620857875930471,
+    0.8566744170483189
+   ],
+   "p_two": 0.9307069293070693
+  },
+  "DPT T-L-fact true current slip - DPT T-L-fact (cost of the stationary-slip assumption)": {
+   "d": 0.27246144494058827,
+   "ci95": [
+    -0.5674929729952245,
+    1.3500666376353074
+   ],
+   "p_two": 0.6045395460453955
+  },
+  "DPT student - DPT point IMAGINE": {
+   "d": -0.3223984252266539,
+   "ci95": [
+    -1.9731020630461866,
+    1.284271104215219
+   ],
+   "p_two": 0.6999300069993001
+  },
+  "DPT-NS T-L-fact - DPT-NS best fixed rule": {
+   "d": 1.4741286423268054,
+   "ci95": [
+    0.38626762220482064,
+    2.614369906008903
+   ],
+   "p_two": 0.007799220077992201
+  },
+  "DPT T-L-fact - DPT Bayesian IMAGINE": {
+   "d": 0.6901043295757325,
+   "ci95": [
+    -0.6390661952169192,
+    1.8788166898398917
+   ],
+   "p_two": 0.268973102689731
+  }
+ },
+ "slip_estimates": [
+  {
+   "setting": "G-SLIP",
+   "p": 0.0,
+   "p_old": 0.2,
+   "mean": 0.0947,
+   "std": 0.075
+  },
+  {
+   "setting": "G-SLIP",
+   "p": 0.1,
+   "p_old": 0.0,
+   "mean": 0.0668,
+   "std": 0.0733
+  },
+  {
+   "setting": "G-SLIP",
+   "p": 0.2,
+   "p_old": 0.0,
+   "mean": 0.1052,
+   "std": 0.0708
+  },
+  {
+   "setting": "G-SLIP-LAYOUT",
+   "p": 0.0,
+   "p_old": 0.2,
+   "mean": 0.1115,
+   "std": 0.0818
+  },
+  {
+   "setting": "G-SLIP-LAYOUT",
+   "p": 0.1,
+   "p_old": 0.0,
+   "mean": 0.0549,
+   "std": 0.052
+  },
+  {
+   "setting": "G-SLIP-LAYOUT",
+   "p": 0.2,
+   "p_old": 0.0,
+   "mean": 0.0979,
+   "std": 0.0705
+  }
+ ],
+ "minutes": 132.9
+}

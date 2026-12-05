@@ -1,0 +1,46 @@
+{
+  "tuning": {
+    "8": {
+      "k_per_heuristic": {
+        "fifo": "fifo_k8",
+        "dedup_latest": "dedup_latest_k8",
+        "jump_priority": "jump_priority_k6",
+        "removal_effect": "removal_effect_k7"
+      },
+      "best_tuned_heuristic": "jump_priority_k6"
+    },
+    "16": {
+      "k_per_heuristic": {
+        "fifo": "fifo_k13",
+        "dedup_latest": "dedup_latest_k12",
+        "jump_priority": "jump_priority_k6",
+        "removal_effect": "removal_effect_k7"
+      },
+      "best_tuned_heuristic": "dedup_latest_k12"
+    }
+  },
+  "contrasts_DH_minus": {
+    "C3 head (fill B)": {
+      "dJ": -1.8244832267311344,
+      "ci": [
+        -6.602083721668646,
+        2.674582000725314
+      ]
+    },
+    "best tuned heuristic": {
+      "dJ": -5.123842693580047,
+      "ci": [
+        -8.735564151132929,
+        -2.13936379591085
+      ]
+    },
+    "DH-fill": {
+      "dJ": -2.4164451228338435,
+      "ci": [
+        -6.122080972272725,
+        0.7748278506725548
+      ]
+    }
+  },
+  "PASS": false
+}

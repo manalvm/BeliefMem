@@ -1,0 +1,24 @@
+{
+  "best_c4_method_on_val": "S",
+  "kappa_val_best": -1.0039595720808043,
+  "kappa_val_U": -1.2621100624453407,
+  "d_kappa_vs_U": 0.2581504903645364,
+  "dJ_vs_U": 0.6392195974811401,
+  "dJ_vs_U_ci": [
+    -1.3198196432619569,
+    2.6835415360099564
+  ],
+  "criteria": {
+    "d_kappa_vs_U >= min_dkappa": true,
+    "CI(dJ vs U) > 0": false,
+    "kappa_val_best >= 0 (matches val-chosen h*)": false
+  },
+  "mu_star": 0.3,
+  "val_mean_J_by_mu": {
+    "0.3": -8.098147305810736,
+    "1.0": -8.85914124113949,
+    "3.0": -8.853483470293304
+  },
+  "n_val_boards": 20,
+  "PASS": false
+}

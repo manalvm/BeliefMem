@@ -1,0 +1,25 @@
+{
+  "variant": "pure",
+  "val_nll_by_variant": {
+    "pure": 0.8216426968574524,
+    "residual": 0.864232063293457
+  },
+  "tau_fact": 32.0,
+  "tau_valid": 32.0,
+  "L_star": "L-fact",
+  "tune_subset_nll": {
+    "B-fact tau=16": 1.0871,
+    "B-fact tau=32": 1.0634,
+    "B-fact tau=8": 1.1497,
+    "B-fact tau=inf": 1.2255,
+    "B-valid tau=16": 1.0632,
+    "B-valid tau=32": 1.0528,
+    "B-valid tau=8": 1.1071,
+    "B-valid tau=inf": 1.1871,
+    "L-fact": 0.8697,
+    "L-valid": 0.935,
+    "O true board": 0.0652,
+    "P point": 1.2026,
+    "R legacy Bayes": 1.0813
+  }
+}

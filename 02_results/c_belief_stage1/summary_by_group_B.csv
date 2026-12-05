@@ -1,0 +1,29 @@
+group,B,method,J_mean,J_median,fail_rate
+original,8,Bayesian IMAGINE,-6.072,-3.678,0.019
+original,8,T-L-fact,-4.345,-3.262,0.006
+original,8,T-L-valid,-5.668,-3.26,0.017
+original,8,T-legacy,-6.356,-3.915,0.022
+original,8,best fixed rule,-7.101,-3.267,0.026
+original,8,point IMAGINE,-6.641,-3.261,0.022
+original,8,privileged greedy oracle,-3.232,-2.738,0.004
+original,16,Bayesian IMAGINE,-6.075,-3.373,0.019
+original,16,T-L-fact,-4.333,-3.21,0.006
+original,16,T-L-valid,-5.54,-3.205,0.017
+original,16,T-legacy,-6.319,-3.898,0.022
+original,16,best fixed rule,-7.101,-3.267,0.026
+original,16,point IMAGINE,-6.638,-3.249,0.022
+original,16,privileged greedy oracle,-2.982,-2.596,0.002
+short,8,Bayesian IMAGINE,-8.645,-4.0,0.028
+short,8,T-L-fact,-6.037,-3.372,0.011
+short,8,T-L-valid,-6.367,-3.389,0.019
+short,8,T-legacy,-8.695,-4.0,0.031
+short,8,best fixed rule,-9.819,-3.583,0.047
+short,8,point IMAGINE,-9.487,-3.581,0.044
+short,8,privileged greedy oracle,-2.846,-2.552,0.0
+short,16,Bayesian IMAGINE,-10.202,-4.0,0.047
+short,16,T-L-fact,-5.911,-3.366,0.011
+short,16,T-L-valid,-7.278,-3.408,0.028
+short,16,T-legacy,-8.682,-4.0,0.031
+short,16,best fixed rule,-9.819,-3.583,0.047
+short,16,point IMAGINE,-9.486,-3.583,0.044
+short,16,privileged greedy oracle,-2.821,-2.506,0.0

@@ -1,0 +1,7 @@
+method,fail,n,catastrophic_loop_share,imag_minus_true,recon_err_point,recon_err_bayes,p0_share,short_share
+Bayesian IMAGINE,False,34766,0.0,-1.3053,2.8709,2.9561,0.3149,0.3929
+Bayesian IMAGINE,True,1234,0.9538,107.7894,3.4368,3.6005,0.8525,0.6013
+best fixed rule,False,34560,0.0,,2.8724,2.9612,0.3138,0.3931
+best fixed rule,True,1440,0.9278,,3.3208,3.3875,0.8014,0.5653
+point IMAGINE,False,34631,0.0,1.5269,2.872,2.9617,0.3148,0.3931
+point IMAGINE,True,1369,0.927,110.837,3.3535,3.3959,0.8013,0.5756

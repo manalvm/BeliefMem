@@ -1,0 +1,33 @@
+group,B,method,J_mean,J_median,fail_rate,size
+original,8,Bayesian IMAGINE,-5.817,-3.76,0.017,8.0
+original,8,EXPL T-point,-5.911,-3.154,0.019,2.843
+original,8,T-CVaR,-5.314,-4.0,0.011,3.713
+original,8,T-mean,-5.372,-3.952,0.013,4.078
+original,8,best fixed rule,-5.153,-3.0,0.013,8.0
+original,8,point IMAGINE,-4.869,-3.0,0.011,8.0
+original,8,privileged best candidate,-3.318,-3.0,0.002,8.0
+original,8,privileged greedy oracle,-2.657,-2.42,0.0,2.622
+original,16,Bayesian IMAGINE,-5.643,-3.25,0.017,11.896
+original,16,EXPL T-point,-5.921,-3.157,0.019,3.496
+original,16,T-CVaR,-5.317,-4.0,0.011,5.587
+original,16,T-mean,-5.37,-3.786,0.013,6.189
+original,16,best fixed rule,-5.153,-3.0,0.013,8.0
+original,16,point IMAGINE,-4.938,-3.0,0.011,8.037
+original,16,privileged best candidate,-3.162,-2.954,0.002,12.052
+original,16,privileged greedy oracle,-2.615,-2.373,0.0,3.698
+short,8,Bayesian IMAGINE,-9.834,-4.0,0.044,8.0
+short,8,EXPL T-point,-10.626,-4.0,0.05,3.006
+short,8,T-CVaR,-9.96,-4.114,0.042,4.125
+short,8,T-mean,-9.055,-4.063,0.039,4.433
+short,8,best fixed rule,-10.847,-4.0,0.05,8.0
+short,8,point IMAGINE,-10.379,-4.0,0.047,8.0
+short,8,privileged best candidate,-3.976,-3.257,0.003,8.0
+short,8,privileged greedy oracle,-2.871,-2.727,0.0,2.339
+short,16,Bayesian IMAGINE,-8.506,-4.0,0.033,11.917
+short,16,EXPL T-point,-10.463,-4.0,0.05,3.711
+short,16,T-CVaR,-9.771,-4.112,0.042,5.75
+short,16,T-mean,-8.986,-4.086,0.039,6.533
+short,16,best fixed rule,-10.847,-4.0,0.05,8.0
+short,16,point IMAGINE,-10.319,-4.0,0.047,8.1
+short,16,privileged best candidate,-4.517,-3.257,0.008,11.694
+short,16,privileged greedy oracle,-2.808,-2.584,0.0,3.439

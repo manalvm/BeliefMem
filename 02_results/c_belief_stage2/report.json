@@ -1,0 +1,152 @@
+{
+  "label": "Experiment C Stage 2 - CONFIRMATORY (C_BELIEF_STAGE2.md)",
+  "dpt_seeds_present": [
+    0,
+    1,
+    2
+  ],
+  "primary_complete": true,
+  "H1": {
+    "d": 4.0329557427968385,
+    "ci95": [
+      2.776525281333954,
+      5.339688971031431
+    ],
+    "p_two": 0.00019998000199980003,
+    "n_boards": 100,
+    "fail_T-L-fact": 0.012666666666666666,
+    "fail_point": 0.043333333333333335,
+    "fail_diff": {
+      "d": -0.03066666666666667,
+      "ci95": [
+        -0.04233333333333333,
+        -0.02
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100
+    },
+    "H1_superiority": true,
+    "H1_fail_noninferior": true,
+    "CONFIRMED": true
+  },
+  "secondary_family": {
+    "H2 T-L-fact - T-legacy": {
+      "d": 2.086145094926929,
+      "ci95": [
+        1.22397318255953,
+        2.9952946030497354
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100,
+      "p_holm": 0.0005999400059994001,
+      "tested": true,
+      "supported": true
+    },
+    "H3 T-L-fact - best fixed rule": {
+      "d": 4.241806649960299,
+      "ci95": [
+        2.9227169110778806,
+        5.649377716799985
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100,
+      "p_holm": 0.0005999400059994001,
+      "tested": true,
+      "supported": true
+    },
+    "H4 T-L-fact - Bayesian IMAGINE": {
+      "d": 3.053855773353841,
+      "ci95": [
+        2.065124615830815,
+        4.108866353033898
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100,
+      "p_holm": 0.0005999400059994001,
+      "tested": true,
+      "supported": true
+    }
+  },
+  "VERDICT": "CONFIRMED",
+  "MECHANISM (H2: improvement attributable to the learned belief)": true,
+  "replication": {
+    "DPT seed 1": {
+      "d": 3.8950795126694713,
+      "ci95": [
+        2.566040698307738,
+        5.316298426065298
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100,
+      "p_holm": 0.00039996000399960006,
+      "replicates": true
+    },
+    "DPT seed 2": {
+      "d": 4.042715310916641,
+      "ci95": [
+        2.6679555089191758,
+        5.508828237146994
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100,
+      "p_holm": 0.00039996000399960006,
+      "replicates": true
+    }
+  },
+  "descriptive": {
+    "pooled over complete DPT seeds: T-L-fact - point IMAGINE": {
+      "d": 3.9902501887943167,
+      "ci95": [
+        2.7557841139267514,
+        5.310891879104201
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100
+    },
+    "gap closure seed0 (T-L-fact vs T-legacy -> oracle)": 0.45589168396088164,
+    "T-L-fact - point IMAGINE seed0 (original)": {
+      "d": 3.350446273661134,
+      "ci95": [
+        2.1076970850795034,
+        4.729141654442273
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100
+    },
+    "T-L-fact - point IMAGINE seed0 (short)": {
+      "d": 5.0567199465003965,
+      "ci95": [
+        3.0934722025132584,
+        7.071013978914156
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100
+    },
+    "T-L-fact - point IMAGINE seed0 (B=8)": {
+      "d": 3.9896587381515842,
+      "ci95": [
+        2.7167472716222583,
+        5.325533777065323
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100
+    },
+    "T-L-fact - point IMAGINE seed0 (B=16)": {
+      "d": 4.0762527474420915,
+      "ci95": [
+        2.8215493566679557,
+        5.403324173036255
+      ],
+      "p_two": 0.00019998000199980003,
+      "n_boards": 100
+    },
+    "board-median difference seed0 (median over boards of per-board median J)": 0.004656168795288629,
+    "share of boards where T-L-fact > point IMAGINE (seed0)": 0.74,
+    "mean seconds per instance (both B)": {
+      "comparators": 0.8572958822553254,
+      "T-L-fact": 11.688625103085558,
+      "T-legacy": 11.78762329299377
+    }
+  },
+  "minutes": 76.6
+}

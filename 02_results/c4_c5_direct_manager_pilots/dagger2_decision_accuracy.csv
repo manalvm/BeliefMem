@@ -1,0 +1,7 @@
+model,states,acc_all,acc_decisive,premature_stop_rate
+D1,expert,0.88,0.437,0.142
+D1,own,0.633,0.372,0.263
+D2,expert,0.881,0.476,0.152
+D2,own,0.629,0.424,0.07
+R0,expert,0.914,0.491,0.203
+R0,own,0.642,0.33,0.535

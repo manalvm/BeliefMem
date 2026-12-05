@@ -1,0 +1,5 @@
+method,J_mean,J_median,fail_rate,fallback_rate,n
+best candidate (privileged),-5.12,-3.111,0.015,,3000
+Bayes-mean IMAGINE,-8.333,-3.73,0.036,0.365,3000
+point IMAGINE,-8.407,-3.364,0.036,0.988,3000
+best fixed rule,-8.803,-3.365,0.041,,3000

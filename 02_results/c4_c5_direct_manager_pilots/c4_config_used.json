@@ -1,0 +1,47 @@
+{
+  "n": 30,
+  "H": 32,
+  "budgets": [
+    8,
+    16
+  ],
+  "settings": [
+    "S1",
+    "S1-NS",
+    "S1-REC",
+    "S1-NS-short",
+    "S1-REC-short"
+  ],
+  "slip_p": [
+    0.0,
+    0.1,
+    0.2
+  ],
+  "n_train_orig": 400,
+  "n_train_short": 400,
+  "pilot_val_boards": 20,
+  "n_val_boards": 50,
+  "n_test_boards": 100,
+  "banzhaf_samples": 16,
+  "greedy_steps": 16,
+  "beam_width": 4,
+  "random_samples": 64,
+  "manager_seeds": [
+    0,
+    1,
+    2
+  ],
+  "manager_steps": 3000,
+  "lambda_v": 1.0,
+  "tune_mu": [
+    0.3,
+    1.0,
+    3.0
+  ],
+  "gate_min_dkappa": 0.1,
+  "backbone": "checkpoints/dpt_stationary_N30_seed0.pt",
+  "backbone_path": "/home/user/boardmem/checkpoints/dpt_stationary_N30_seed0.pt",
+  "backbone_sha256": "359e6ea4c14cd977d05e410b2594f31aa3a4c5563df0d0c3307ef452089adc47",
+  "device": "cpu",
+  "c3_data_dir": "results/kaggle_c3/results_boardmem_full/c3/data"
+}

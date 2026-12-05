@@ -1,0 +1,67 @@
+{
+  "label": "EXPLORATORY - run despite the failed step-0a+ gate; C3 training boards only",
+  "k_min_tuned_on_boards_200_299": {
+    "R0_B8": 6,
+    "R0_B16": 6,
+    "D1_B8": 8,
+    "D1_B16": 8
+  },
+  "contrasts_pooled_B8_B16": {
+    "D1 safeguard - best tuned-k rule": {
+      "dJ": -1.703,
+      "ci": [
+        -4.319,
+        0.283
+      ]
+    },
+    "D1 safeguard - jump_priority (B)": {
+      "dJ": -1.372,
+      "ci": [
+        -4.487,
+        1.561
+      ]
+    },
+    "D1 safeguard - C3 head (fill B)": {
+      "dJ": 1.597,
+      "ci": [
+        -1.108,
+        4.519
+      ]
+    },
+    "D1 safeguard - R0 safeguard": {
+      "dJ": 0.211,
+      "ci": [
+        -2.223,
+        2.6
+      ]
+    },
+    "D1 STOP - R0 STOP": {
+      "dJ": 3.847,
+      "ci": [
+        0.794,
+        7.324
+      ]
+    },
+    "D1 fill-B - R0 fill-B": {
+      "dJ": 1.279,
+      "ci": [
+        -0.091,
+        2.921
+      ]
+    },
+    "D1 fill-B - best tuned-k rule": {
+      "dJ": -1.428,
+      "ci": [
+        -3.28,
+        0.216
+      ]
+    },
+    "D1 STOP - best tuned-k rule": {
+      "dJ": -1.277,
+      "ci": [
+        -3.777,
+        0.547
+      ]
+    }
+  }
+}

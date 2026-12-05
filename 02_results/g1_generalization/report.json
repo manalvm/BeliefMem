@@ -1,0 +1,137 @@
+{
+ "label": "G1 generalization (pre-registered: G1_GENERALIZATION.md)",
+ "mode": "full",
+ "primary": {
+  "H1 new change types: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 2.256427941999546,
+   "ci95": [
+    0.7097438431449444,
+    3.932535009824004
+   ],
+   "p_two": 0.004199580041995801,
+   "p_holm": 0.004199580041995801,
+   "supported": true
+  },
+  "H2 all settings: DPT + T-L-fact - DPT-NS + best fixed rule": {
+   "d": 2.1802539728850237,
+   "ci95": [
+    1.265291450599147,
+    3.163351419350885
+   ],
+   "p_two": 0.00019998000199980003,
+   "p_holm": 0.00039996000399960006,
+   "supported": true
+  }
+ },
+ "VERDICT": {
+  "H1 new change types: DPT T-L-fact - DPT point IMAGINE": "SUPPORTED",
+  "H2 all settings: DPT + T-L-fact - DPT-NS + best fixed rule": "SUPPORTED"
+ },
+ "descriptive": {
+  "G-LOCAL: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 0.5280775157988921,
+   "ci95": [
+    -1.308314244689477,
+    2.508603978664263
+   ],
+   "p_two": 0.6055394460553944
+  },
+  "G-ABC: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 3.247640990773898,
+   "ci95": [
+    -0.0769945732986705,
+    6.515319735792576
+   ],
+   "p_two": 0.057394260573942604
+  },
+  "G-RANDTIME: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 2.993565319425846,
+   "ci95": [
+    0.7425328056468266,
+    5.710958395414208
+   ],
+   "p_two": 0.007399260073992601
+  },
+  "S1: DPT T-L-fact - DPT point IMAGINE": {
+   "d": -0.9071848664786502,
+   "ci95": [
+    -2.334705457786907,
+    0.18853822309451365
+   ],
+   "p_two": 0.13338666133386662
+  },
+  "S1-NS: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 3.363359191234748,
+   "ci95": [
+    1.221617479270817,
+    5.863481924087238
+   ],
+   "p_two": 0.0011998800119988001
+  },
+  "S1-REC: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 1.1287313780446042,
+   "ci95": [
+    -0.07175016576904199,
+    2.5899395294547602
+   ],
+   "p_two": 0.06999300069993
+  },
+  "S1-NS-short: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 6.049441615624081,
+   "ci95": [
+    3.0846925751066325,
+    9.347371980443995
+   ],
+   "p_two": 0.00019998000199980003
+  },
+  "S1-REC-short: DPT T-L-fact - DPT point IMAGINE": {
+   "d": 2.8933083874671177,
+   "ci95": [
+    0.6346356365659829,
+    5.382417852508971
+   ],
+   "p_two": 0.0091990800919908
+  },
+  "new types: DPT student - DPT point IMAGINE": {
+   "d": 0.29948690967233976,
+   "ci95": [
+    -1.231695808393136,
+    1.904294120174674
+   ],
+   "p_two": 0.7175282471752825
+  },
+  "all: DPT-NS T-L-fact - DPT-NS best fixed rule": {
+   "d": 2.116566642836366,
+   "ci95": [
+    1.0855499326952536,
+    3.250279022274233
+   ],
+   "p_two": 0.00019998000199980003
+  },
+  "all: DPT + T-L-fact - DPT-NS + T-L-fact": {
+   "d": 0.0636873300486581,
+   "ci95": [
+    -0.48656603695324163,
+    0.603782878431581
+   ],
+   "p_two": 0.8161183881611839
+  },
+  "all: DPT + T-L-fact - DPT-NS full history (over budget)": {
+   "d": 1.9675995842352192,
+   "ci95": [
+    1.1197663768449264,
+    2.873829551729295
+   ],
+   "p_two": 0.00019998000199980003
+  },
+  "original settings: DPT T-L-fact - DPT point IMAGINE (replication)": {
+   "d": 2.50553114117838,
+   "ci95": [
+    1.3766666754383468,
+    3.7056459065239147
+   ],
+   "p_two": 0.00019998000199980003
+  }
+ },
+ "minutes": 281.4
+}

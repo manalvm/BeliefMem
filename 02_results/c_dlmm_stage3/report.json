@@ -1,0 +1,570 @@
+{
+ "label": "Experiment C Stage 3 - direct learned memory manager (pre-registered: C_DLMM_STAGE3.md)",
+ "mode": "full",
+ "selection": {
+  "config": "transformer_tau1",
+  "mode": "stop",
+  "kappa": 20.0,
+  "val_mean_J": -7.108808110844946,
+  "ranking": [
+   [
+    "transformer_tau1|stop|k20",
+    -7.108808110844946
+   ],
+   [
+    "transformer_tau1|truncate|k20",
+    -7.3126064316890655
+   ],
+   [
+    "transformer_tau2|stop|k5",
+    -7.400357216802747
+   ],
+   [
+    "transformer_tau2|stop|k0",
+    -7.405555963264878
+   ],
+   [
+    "transformer_tau1|stop|k0",
+    -7.467322136218135
+   ],
+   [
+    "transformer_tau2|stop|k20",
+    -7.4812082866457
+   ],
+   [
+    "transformer_tau1|stop|k5",
+    -7.514185305082952
+   ],
+   [
+    "transformer_tau0.5|stop|k0",
+    -7.582906142455568
+   ],
+   [
+    "transformer_tau2|truncate|k0",
+    -7.637662269802177
+   ],
+   [
+    "transformer_tau2|truncate|k5",
+    -7.6482303549473905
+   ],
+   [
+    "transformer_tau0.5|stop|k5",
+    -7.664260551501551
+   ],
+   [
+    "gnn_tau1|stop|k0",
+    -7.696679359395275
+   ],
+   [
+    "gnn_tau1|stop|k5",
+    -7.699640619770077
+   ],
+   [
+    "transformer_tau0.5|stop|k20",
+    -7.731587370328319
+   ],
+   [
+    "transformer_tau1|truncate|k5",
+    -7.765592893847975
+   ],
+   [
+    "gnn_tau1|truncate|k0",
+    -7.794654707462128
+   ],
+   [
+    "transformer_tau1|truncate|k0",
+    -7.795651086878497
+   ],
+   [
+    "transformer_tau0.5|truncate|k20",
+    -7.82993889658403
+   ],
+   [
+    "gnn_tau2|truncate|k0",
+    -7.830908134768139
+   ],
+   [
+    "transformer_tau2|truncate|k20",
+    -7.851697643285518
+   ],
+   [
+    "transformer_tau0.5|truncate|k5",
+    -7.941537894985455
+   ],
+   [
+    "transformer_tau0.5|truncate|k0",
+    -7.949469491205628
+   ],
+   [
+    "gnn_tau2|stop|k5",
+    -7.955841764935652
+   ],
+   [
+    "gnn_tau2|truncate|k5",
+    -7.960087384274566
+   ],
+   [
+    "gnn_tau1|stop|k20",
+    -7.962649190544439
+   ],
+   [
+    "gnn_tau2|stop|k0",
+    -7.972719717051857
+   ],
+   [
+    "gnn_tau1|truncate|k5",
+    -7.990257394639837
+   ],
+   [
+    "gnn_tau0.5|truncate|k0",
+    -8.003238981159067
+   ],
+   [
+    "gnn_tau0.5|truncate|k5",
+    -8.003297278922915
+   ],
+   [
+    "gnn_tau0.5|truncate|k20",
+    -8.121025198729981
+   ],
+   [
+    "gnn_tau0.5|stop|k0",
+    -8.179709058840391
+   ],
+   [
+    "gnn_tau2|stop|k20",
+    -8.270480869746342
+   ],
+   [
+    "gnn_tau1|truncate|k20",
+    -8.279277020585372
+   ],
+   [
+    "gnn_tau2|truncate|k20",
+    -8.291306494281365
+   ],
+   [
+    "gnn_tau0.5|stop|k5",
+    -8.332715072184811
+   ],
+   [
+    "gnn_tau0.5|stop|k20",
+    -8.508573283987019
+   ]
+  ]
+ },
+ "final": {
+  "config": "transformer_tau1",
+  "cfg": {
+   "name": "transformer_tau1",
+   "encoder": "transformer",
+   "tau": 1.0
+  },
+  "rounds": 2,
+  "mode": "stop",
+  "kappa": 20.0,
+  "model_paths": [
+   "/kaggle/working/boardmem/results/c_dlmm_stage3/models/transformer_tau1_r2_s0.pt",
+   "/kaggle/working/boardmem/results/c_dlmm_stage3/models/transformer_tau1_r2_s1.pt",
+   "/kaggle/working/boardmem/results/c_dlmm_stage3/models/transformer_tau1_r2_s2.pt"
+  ],
+  "model_sha256": [
+   "7e226ec3b9c882d16bea6c9c7a31d7c28ad7dcc817724b619328ad3b026c8874",
+   "df06ae6fb32bc5a0745efa7b3d4cd3a9768e1361f14bda390d8fa7a91bd59803",
+   "320a4ab984c28ecfea499319ac9240dc7bb27976e983a1443970a99576b61393"
+  ],
+  "val": {
+   "student": -6.865156599734417,
+   "teacher": -5.794543575440506,
+   "point": -8.134667009462873,
+   "student_minus_point": 1.269510409728458,
+   "retained_gain": 0.5424971996226432,
+   "rounds_J": {
+    "0": -7.108808110844946,
+    "1": -7.542595635477013,
+    "2": -6.865156599734417
+   }
+  },
+  "GATE_PASSED": true
+ },
+ "validation_summary": {
+  "Bayesian IMAGINE": {
+   "J_mean": -8.413265239783737,
+   "fail": 0.033666666666666664
+  },
+  "T-L-fact-lite": {
+   "J_mean": -6.995069595227966,
+   "fail": 0.024666666666666667
+  },
+  "abl_nobelief|truncate|k0": {
+   "J_mean": -8.031932929932138,
+   "fail": 0.029333333333333333
+  },
+  "abl_nograph|truncate|k0": {
+   "J_mean": -7.536054212046224,
+   "fail": 0.027666666666666666
+  },
+  "abl_nolistwise|truncate|k0": {
+   "J_mean": -9.49456786777049,
+   "fail": 0.041
+  },
+  "abl_norisk|truncate|k0": {
+   "J_mean": -7.535682250377667,
+   "fail": 0.027666666666666666
+  },
+  "abl_novisit|truncate|k0": {
+   "J_mean": -8.124378127522625,
+   "fail": 0.03333333333333333
+  },
+  "abl_pointwise|truncate|k0": {
+   "J_mean": -8.800160943185592,
+   "fail": 0.037
+  },
+  "best fixed rule": {
+   "J_mean": -8.535694174195278,
+   "fail": 0.036
+  },
+  "gnn_tau0.5|stop|k0": {
+   "J_mean": -8.179709058840391,
+   "fail": 0.033666666666666664
+  },
+  "gnn_tau0.5|stop|k20": {
+   "J_mean": -8.508573283987019,
+   "fail": 0.036333333333333336
+  },
+  "gnn_tau0.5|stop|k5": {
+   "J_mean": -8.332715072184811,
+   "fail": 0.035666666666666666
+  },
+  "gnn_tau0.5|truncate|k0": {
+   "J_mean": -8.003238981159067,
+   "fail": 0.03233333333333333
+  },
+  "gnn_tau0.5|truncate|k20": {
+   "J_mean": -8.121025198729981,
+   "fail": 0.03333333333333333
+  },
+  "gnn_tau0.5|truncate|k5": {
+   "J_mean": -8.003297278922915,
+   "fail": 0.03266666666666666
+  },
+  "gnn_tau1|stop|k0": {
+   "J_mean": -7.696679359395275,
+   "fail": 0.029666666666666668
+  },
+  "gnn_tau1|stop|k20": {
+   "J_mean": -7.962649190544439,
+   "fail": 0.03133333333333333
+  },
+  "gnn_tau1|stop|k5": {
+   "J_mean": -7.699640619770077,
+   "fail": 0.029
+  },
+  "gnn_tau1|truncate|k0": {
+   "J_mean": -7.794654707462128,
+   "fail": 0.030666666666666665
+  },
+  "gnn_tau1|truncate|k20": {
+   "J_mean": -8.279277020585372,
+   "fail": 0.033666666666666664
+  },
+  "gnn_tau1|truncate|k5": {
+   "J_mean": -7.990257394639837,
+   "fail": 0.03166666666666667
+  },
+  "gnn_tau2|stop|k0": {
+   "J_mean": -7.972719717051857,
+   "fail": 0.03133333333333333
+  },
+  "gnn_tau2|stop|k20": {
+   "J_mean": -8.270480869746342,
+   "fail": 0.034
+  },
+  "gnn_tau2|stop|k5": {
+   "J_mean": -7.955841764935652,
+   "fail": 0.03133333333333333
+  },
+  "gnn_tau2|truncate|k0": {
+   "J_mean": -7.830908134768139,
+   "fail": 0.030333333333333334
+  },
+  "gnn_tau2|truncate|k20": {
+   "J_mean": -8.291306494281365,
+   "fail": 0.034333333333333334
+  },
+  "gnn_tau2|truncate|k5": {
+   "J_mean": -7.960087384274566,
+   "fail": 0.03133333333333333
+  },
+  "point IMAGINE": {
+   "J_mean": -8.134667009462873,
+   "fail": 0.033
+  },
+  "teacher T-L-fact": {
+   "J_mean": -5.794543575440506,
+   "fail": 0.015
+  },
+  "transformer_tau0.5|stop|k0": {
+   "J_mean": -7.582906142455568,
+   "fail": 0.028
+  },
+  "transformer_tau0.5|stop|k20": {
+   "J_mean": -7.731587370328319,
+   "fail": 0.029333333333333333
+  },
+  "transformer_tau0.5|stop|k5": {
+   "J_mean": -7.664260551501551,
+   "fail": 0.028666666666666667
+  },
+  "transformer_tau0.5|truncate|k0": {
+   "J_mean": -7.949469491205628,
+   "fail": 0.03166666666666667
+  },
+  "transformer_tau0.5|truncate|k20": {
+   "J_mean": -7.82993889658403,
+   "fail": 0.030333333333333334
+  },
+  "transformer_tau0.5|truncate|k5": {
+   "J_mean": -7.941537894985455,
+   "fail": 0.03133333333333333
+  },
+  "transformer_tau1_r1|stop|k20": {
+   "J_mean": -7.542595635477013,
+   "fail": 0.02666666666666667
+  },
+  "transformer_tau1_r2|stop|k20": {
+   "J_mean": -6.865156599734417,
+   "fail": 0.021
+  },
+  "transformer_tau1|stop|k0": {
+   "J_mean": -7.467322136218135,
+   "fail": 0.027333333333333334
+  },
+  "transformer_tau1|stop|k20": {
+   "J_mean": -7.108808110844946,
+   "fail": 0.024333333333333332
+  },
+  "transformer_tau1|stop|k5": {
+   "J_mean": -7.514185305082952,
+   "fail": 0.027666666666666666
+  },
+  "transformer_tau1|truncate|k0": {
+   "J_mean": -7.795651086878497,
+   "fail": 0.03
+  },
+  "transformer_tau1|truncate|k20": {
+   "J_mean": -7.3126064316890655,
+   "fail": 0.025666666666666667
+  },
+  "transformer_tau1|truncate|k5": {
+   "J_mean": -7.765592893847975,
+   "fail": 0.029666666666666668
+  },
+  "transformer_tau2|stop|k0": {
+   "J_mean": -7.405555963264878,
+   "fail": 0.025666666666666667
+  },
+  "transformer_tau2|stop|k20": {
+   "J_mean": -7.4812082866457,
+   "fail": 0.026
+  },
+  "transformer_tau2|stop|k5": {
+   "J_mean": -7.400357216802747,
+   "fail": 0.025666666666666667
+  },
+  "transformer_tau2|truncate|k0": {
+   "J_mean": -7.637662269802177,
+   "fail": 0.028
+  },
+  "transformer_tau2|truncate|k20": {
+   "J_mean": -7.851697643285518,
+   "fail": 0.029333333333333333
+  },
+  "transformer_tau2|truncate|k5": {
+   "J_mean": -7.6482303549473905,
+   "fail": 0.027666666666666666
+  }
+ },
+ "secondary_family_seed0": {
+  "student - best fixed rule": {
+   "d": 1.6089637124968938,
+   "ci95": [
+    0.2034218394739104,
+    3.0561235285562858
+   ],
+   "p_two": 0.0235976402359764,
+   "p_holm": 0.05039496050394961
+  },
+  "student - Bayesian IMAGINE": {
+   "d": 0.8540490689185668,
+   "ci95": [
+    -0.4252885329503986,
+    2.1388811938338983
+   ],
+   "p_two": 0.18938106189381063,
+   "p_holm": 0.18938106189381063
+  },
+  "student - T-L-fact-lite": {
+   "d": -1.175313760168054,
+   "ci95": [
+    -2.2017151612252346,
+    -0.2197512978175488
+   ],
+   "p_two": 0.016798320167983202,
+   "p_holm": 0.05039496050394961
+  }
+ },
+ "descriptive": {
+  "retained_gain_seed0": 0.40966187208224014,
+  "share_boards_student_ge_teacher": 0.28,
+  "jaccard_with_teacher": 0.1917532118458111,
+  "by_group": {
+   "original": {
+    "d": -1.9469214506531067,
+    "ci95": [
+     -3.3945426195319217,
+     -0.6895109212286417
+    ],
+    "p_two": 0.0017998200179982
+   },
+   "short": {
+    "d": -2.8425429889900458,
+    "ci95": [
+     -4.4433838316803165,
+     -1.269393607085048
+    ],
+    "p_two": 0.0005999400059994001
+   }
+  },
+  "by_B": {
+   "8": {
+    "d": -2.1842554879345797,
+    "ci95": [
+     -3.3722749028870354,
+     -1.1298609860852902
+    ],
+    "p_two": 0.00019998000199980003
+   },
+   "16": {
+    "d": -2.426084644041185,
+    "ci95": [
+     -3.5559038978772666,
+     -1.397018033153523
+    ],
+    "p_two": 0.00019998000199980003
+   }
+  }
+ },
+ "per_dpt_seed": {
+  "0": {
+   "P1 student - point IMAGINE": {
+    "d": 1.5996599915228464,
+    "ci95": [
+     0.21148377340019445,
+     3.0241440207477925
+    ],
+    "p_two": 0.024197580241975804
+   },
+   "P2 student - teacher": {
+    "d": -2.3051700659878827,
+    "ci95": [
+     -3.430907145999135,
+     -1.3194338852973853
+    ],
+    "p_two": 0.00019998000199980003
+   },
+   "P3 failure student - teacher": {
+    "d": 0.015666666666666666,
+    "ci95": [
+     0.007333333333333334,
+     0.025000000000000005
+    ],
+    "p_two": 0.00019998000199980003
+   },
+   "P4 speed-up (median teacher s / median student s)": 310.1053363223022,
+   "median seconds": {
+    "teacher": 32.187215305999416,
+    "student": 0.1037944579984468,
+    "lite": 6.148973370502063
+   },
+   "P1_ok": true,
+   "P2_ok": false,
+   "P3_ok": false,
+   "P4_ok": true,
+   "CONFIRMED": false
+  },
+  "1": {
+   "P1 student - point IMAGINE": {
+    "d": 1.2282353508691939,
+    "ci95": [
+     -0.3113304848078376,
+     2.75911787248375
+    ],
+    "p_two": 0.11238876112388761
+   },
+   "P2 student - teacher": {
+    "d": -2.2009806339522386,
+    "ci95": [
+     -3.359317845442805,
+     -1.10380656179922
+    ],
+    "p_two": 0.00019998000199980003
+   },
+   "P3 failure student - teacher": {
+    "d": 0.013000000000000001,
+    "ci95": [
+     0.0029916666666667396,
+     0.023666666666666666
+    ],
+    "p_two": 0.012998700129987
+   },
+   "P4 speed-up (median teacher s / median student s)": 304.77616175295856,
+   "median seconds": {
+    "teacher": 26.709850286499204,
+    "student": 0.08763759649991695,
+    "lite": 5.015627781000148
+   },
+   "P1_ok": false,
+   "P2_ok": false,
+   "P3_ok": false,
+   "P4_ok": true
+  },
+  "2": {
+   "P1 student - point IMAGINE": {
+    "d": 1.0919028271063522,
+    "ci95": [
+     -0.2523324391877412,
+     2.468156636562982
+    ],
+    "p_two": 0.11478852114788521
+   },
+   "P2 student - teacher": {
+    "d": -1.626661297869869,
+    "ci95": [
+     -2.586089116651127,
+     -0.7391536678146717
+    ],
+    "p_two": 0.00039996000399960006
+   },
+   "P3 failure student - teacher": {
+    "d": 0.01,
+    "ci95": [
+     0.0019999999999999996,
+     0.019
+    ],
+    "p_two": 0.015998400159984
+   },
+   "P4 speed-up (median teacher s / median student s)": 301.8738011688836,
+   "median seconds": {
+    "teacher": 26.77559879349974,
+    "student": 0.0886979879996943,
+    "lite": 5.049543368000741
+   },
+   "P1_ok": false,
+   "P2_ok": false,
+   "P3_ok": false,
+   "P4_ok": true
+  }
+ },
+ "VERDICT": "NOT CONFIRMED"
+}

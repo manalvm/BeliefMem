@@ -1,0 +1,9 @@
+method,J_mean,J_median,fail_rate,size,imag_minus_true
+privileged greedy oracle,-2.717,-2.464,0.0,3.052,
+privileged best candidate,-3.643,-3.0,0.003,9.954,
+T-mean,-6.831,-4.0,0.023,5.273,2.928
+point IMAGINE,-7.082,-3.312,0.026,8.031,4.141
+Bayesian IMAGINE,-7.106,-3.92,0.026,9.952,1.443
+T-CVaR,-7.135,-4.0,0.023,4.765,3.135
+best fixed rule,-7.431,-3.313,0.028,8.0,
+EXPL T-point,-7.767,-3.39,0.031,3.245,4.989

@@ -1,0 +1,279 @@
+{
+  "label": "PRE-REGISTERED VALIDATION (val-gate), not test evidence; model-based selection, not learned memory management",
+  "tuning": {
+    "point IMAGINE": {
+      "method": "point",
+      "tau": null,
+      "beta": 0.0,
+      "delta": 2.0,
+      "val_select_mean_J": -6.8708246172062175
+    },
+    "Bayes-mean IMAGINE": {
+      "method": "bayes",
+      "tau": 16.0,
+      "beta": 0.0,
+      "delta": 0.0,
+      "val_select_mean_J": -6.424960908099172
+    },
+    "Bayes-LCB IMAGINE": {
+      "method": "bayes",
+      "tau": 16.0,
+      "beta": 0.0,
+      "delta": 0.0,
+      "val_select_mean_J": -6.424960908099172
+    }
+  },
+  "default_rule": {
+    "8": [
+      "jump_priority",
+      "8"
+    ],
+    "16": [
+      "jump_priority",
+      "8"
+    ]
+  },
+  "tuned_k": {
+    "8": {
+      "fifo": 8,
+      "dedup_latest": 8,
+      "jump_priority": 8,
+      "removal_effect": 8
+    },
+    "16": {
+      "fifo": 14,
+      "dedup_latest": 12,
+      "jump_priority": 8,
+      "removal_effect": 10
+    }
+  },
+  "contrasts": {
+    "pooled": {
+      "R1 point IMAGINE - best fixed rule": {
+        "dJ": 0.425,
+        "ci": [
+          0.108,
+          0.842
+        ]
+      },
+      "R2 Bayes-mean - point IMAGINE": {
+        "dJ": 0.957,
+        "ci": [
+          0.321,
+          1.622
+        ]
+      },
+      "R3 Bayes-LCB - Bayes-mean": {
+        "dJ": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "GO-a Bayes-LCB - best fixed rule": {
+        "dJ": 1.382,
+        "ci": [
+          0.585,
+          2.226
+        ]
+      },
+      "GO-b Bayes-LCB - point IMAGINE": {
+        "dJ": 0.957,
+        "ci": [
+          0.321,
+          1.622
+        ]
+      },
+      "Bayes-mean - best fixed rule": {
+        "dJ": 1.382,
+        "ci": [
+          0.585,
+          2.226
+        ]
+      }
+    },
+    "original_B8": {
+      "R1 point IMAGINE - best fixed rule": {
+        "dJ": 0.507,
+        "ci": [
+          0.023,
+          1.137
+        ]
+      },
+      "R2 Bayes-mean - point IMAGINE": {
+        "dJ": 0.91,
+        "ci": [
+          0.081,
+          1.791
+        ]
+      },
+      "R3 Bayes-LCB - Bayes-mean": {
+        "dJ": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "GO-a Bayes-LCB - best fixed rule": {
+        "dJ": 1.417,
+        "ci": [
+          0.401,
+          2.487
+        ]
+      },
+      "GO-b Bayes-LCB - point IMAGINE": {
+        "dJ": 0.91,
+        "ci": [
+          0.081,
+          1.791
+        ]
+      },
+      "Bayes-mean - best fixed rule": {
+        "dJ": 1.417,
+        "ci": [
+          0.401,
+          2.487
+        ]
+      }
+    },
+    "original_B16": {
+      "R1 point IMAGINE - best fixed rule": {
+        "dJ": 0.495,
+        "ci": [
+          0.013,
+          1.129
+        ]
+      },
+      "R2 Bayes-mean - point IMAGINE": {
+        "dJ": 0.563,
+        "ci": [
+          -0.31,
+          1.46
+        ]
+      },
+      "R3 Bayes-LCB - Bayes-mean": {
+        "dJ": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "GO-a Bayes-LCB - best fixed rule": {
+        "dJ": 1.058,
+        "ci": [
+          0.115,
+          2.067
+        ]
+      },
+      "GO-b Bayes-LCB - point IMAGINE": {
+        "dJ": 0.563,
+        "ci": [
+          -0.31,
+          1.46
+        ]
+      },
+      "Bayes-mean - best fixed rule": {
+        "dJ": 1.058,
+        "ci": [
+          0.115,
+          2.067
+        ]
+      }
+    },
+    "short_B8": {
+      "R1 point IMAGINE - best fixed rule": {
+        "dJ": 0.337,
+        "ci": [
+          0.005,
+          0.896
+        ]
+      },
+      "R2 Bayes-mean - point IMAGINE": {
+        "dJ": 1.19,
+        "ci": [
+          0.3,
+          2.25
+        ]
+      },
+      "R3 Bayes-LCB - Bayes-mean": {
+        "dJ": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "GO-a Bayes-LCB - best fixed rule": {
+        "dJ": 1.527,
+        "ci": [
+          0.41,
+          2.847
+        ]
+      },
+      "GO-b Bayes-LCB - point IMAGINE": {
+        "dJ": 1.19,
+        "ci": [
+          0.3,
+          2.25
+        ]
+      },
+      "Bayes-mean - best fixed rule": {
+        "dJ": 1.527,
+        "ci": [
+          0.41,
+          2.847
+        ]
+      }
+    },
+    "short_B16": {
+      "R1 point IMAGINE - best fixed rule": {
+        "dJ": 0.283,
+        "ci": [
+          -0.009,
+          0.806
+        ]
+      },
+      "R2 Bayes-mean - point IMAGINE": {
+        "dJ": 1.385,
+        "ci": [
+          0.145,
+          2.747
+        ]
+      },
+      "R3 Bayes-LCB - Bayes-mean": {
+        "dJ": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "GO-a Bayes-LCB - best fixed rule": {
+        "dJ": 1.668,
+        "ci": [
+          0.281,
+          3.223
+        ]
+      },
+      "GO-b Bayes-LCB - point IMAGINE": {
+        "dJ": 1.385,
+        "ci": [
+          0.145,
+          2.747
+        ]
+      },
+      "Bayes-mean - best fixed rule": {
+        "dJ": 1.668,
+        "ci": [
+          0.281,
+          3.223
+        ]
+      }
+    }
+  },
+  "verdict": {
+    "R1_replicates": true,
+    "R2_bayes_improves_over_point": true,
+    "R3_risk_adds_benefit": false,
+    "GO": true
+  },
+  "seconds": 826
+}

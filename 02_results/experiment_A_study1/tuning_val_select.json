@@ -1,0 +1,49 @@
+{
+  "tuned_k": {
+    "8": {
+      "fifo": 8,
+      "dedup_latest": 8,
+      "jump_priority": 8,
+      "removal_effect": 8
+    },
+    "16": {
+      "fifo": 14,
+      "dedup_latest": 12,
+      "jump_priority": 8,
+      "removal_effect": 10
+    }
+  },
+  "default_rule": {
+    "8": [
+      "jump_priority",
+      "8"
+    ],
+    "16": [
+      "jump_priority",
+      "8"
+    ]
+  },
+  "selection": {
+    "point IMAGINE": {
+      "method": "point",
+      "tau": null,
+      "beta": 0.0,
+      "delta": 2.0,
+      "val_select_mean_J": -6.8708246172062175
+    },
+    "Bayes-mean IMAGINE": {
+      "method": "bayes",
+      "tau": 16.0,
+      "beta": 0.0,
+      "delta": 0.0,
+      "val_select_mean_J": -6.424960908099172
+    },
+    "Bayes-LCB IMAGINE": {
+      "method": "bayes",
+      "tau": 16.0,
+      "beta": 0.0,
+      "delta": 0.0,
+      "val_select_mean_J": -6.424960908099172
+    }
+  }
+}
